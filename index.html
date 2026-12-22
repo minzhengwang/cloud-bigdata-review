@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="云计算与大数据期末复习。按大纲查考点，练笔试综合题，记录本机学习进度。">
+<title>云计算与大数据 · 期末复习</title>
+<style>
+:root{color-scheme:light;--bg:#f2f6fb;--paper:#fff;--ink:#182d42;--muted:#516477;--line:#d8e2ed;--blue:#214acf;--navy:#142a49;--mint:#aef2d3;--good:#136749;--bad:#973627}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Noto Sans SC","Microsoft YaHei",system-ui,sans-serif} a{color:var(--blue)} button,select,textarea,input{font:inherit} button,select{cursor:pointer} button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #5483ff;outline-offset:4px} h1,h2,h3,p{margin:0} h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.04em} section{scroll-margin-top:85px}
+.wrap{width:min(1110px,calc(100% - 44px));margin:auto}.bar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)} nav{min-height:65px;display:flex;align-items:center;gap:28px}nav a{text-decoration:none;color:var(--ink);font-weight:650}nav .brand{margin-right:auto;display:flex;align-items:center;gap:10px} .logo{width:22px;height:22px;border-radius:6px;background:var(--blue);display:grid;place-items:center;color:white;font-size:12px}
+.hero{margin-top:27px;background:var(--navy);color:white;border-radius:24px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding:48px;overflow:hidden}.hero h1{font-size:clamp(2rem,5vw,3.8rem);letter-spacing:-.055em;line-height:1.19}.hero p{color:#cad9eb;margin-top:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.button{display:inline-block;text-decoration:none;background:var(--blue);color:white;border:1px solid transparent;border-radius:8px;padding:8px 15px;font-weight:700}.hero .button{background:var(--mint);color:#153e38}.hero .outline{background:none;color:white;border-color:#6f87a5}
+.diagram{min-height:230px;padding:20px;background:#203b61;border:1px solid #526982;border-radius:14px}.diagram h2{font-size:1rem;letter-spacing:0}.switcher{margin-top:15px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.switcher button{padding:8px 4px;border:1px solid #637e9c;background:#172e4e;color:white;border-radius:7px}.switcher button[aria-pressed=true]{background:var(--mint);color:#163a34;border-color:var(--mint);font-weight:700}.flow{display:flex;align-items:center;gap:6px;margin-top:17px}.flow span{flex:1;text-align:center;font-size:.88rem;border:1px solid #7389a4;background:#294973;border-radius:6px;padding:9px 4px}.flow b{color:var(--mint)} .diagram p{min-height:48px;font-size:.86rem;margin-top:12px}
+.summary{margin:18px 0 35px;display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:19px 22px}.caption{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:8px}.caption strong{font-size:1rem}.muted{color:var(--muted)} progress{display:block;width:100%;height:12px;accent-color:var(--blue)}.weights{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}.weights span{display:block;color:var(--muted);font-size:.8rem}.weights b{font-size:1.12rem}.heading{display:flex;justify-content:space-between;gap:12px;align-items:end;margin-bottom:12px}.heading p{color:var(--muted)} .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.topic{background:white;border:1px solid var(--line);border-radius:12px;align-self:start;overflow:hidden}.topic[open]{border-color:#8c9fda}.topic summary{padding:14px 16px;cursor:pointer;font-weight:700}.topic summary small{display:block;margin-left:16px;color:var(--muted);font-weight:400}.topic .body{padding:0 16px 15px}.topic ul{padding-left:20px;margin:0 0 8px}.topic label{display:block;margin-top:10px;border-top:1px solid var(--line);padding-top:8px;cursor:pointer}.topic input{accent-color:var(--blue)} .practice{margin:38px 0}.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.toolbar select{border:1px solid #9db0c7;border-radius:7px;background:white;color:var(--ink);padding:6px 9px}.question{margin-bottom:12px}.question h3{font-size:1.03rem}.question p{margin:7px 0}.options{display:grid;gap:6px;margin:10px 0}.options button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:7px;text-align:left;padding:7px 11px}.options button[aria-pressed=true]{border-color:var(--blue);background:#e8efff}.answer{margin-top:12px;background:#eef3fa;border-radius:8px;padding:10px 13px}.answer summary{cursor:pointer;font-weight:700}.note{font-weight:650}.error{color:var(--bad)}.ok{color:var(--good)} textarea{display:block;width:100%;min-height:75px;padding:8px 11px;border:1px solid #9db0c7;border-radius:7px;resize:vertical;color:var(--ink);background:white}footer{border-top:1px solid var(--line);padding:20px 0 28px;color:var(--muted)} footer a{margin-right:12px}
+@media(max-width:820px){.hero{padding:29px;grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{grid-template-columns:1fr}}@media(max-width:490px){.wrap{width:calc(100% - 26px)}nav{gap:13px;font-size:.86rem}.hero{padding:22px}.grid{grid-template-columns:1fr}.heading{display:block}.panel{padding:15px}.diagram{padding:12px}.logo{display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">章节</a><a href="#practice">做题</a></nav></header>
+<main class="wrap">
+<header class="hero">
+<div><h1>云计算与大数据<br>期末复习</h1><p>对照老师的大纲复习九个主题，练单选、填空和笔试大题。</p><div class="actions"><a class="button" href="#practice">开始做题</a><a class="button outline" href="#chapters">按章节复习</a></div></div>
+<div class="diagram"><h2>系统架构速查</h2><div class="switcher" aria-label="选择架构"><button type="button" data-flow="cloud" aria-pressed="true">云平台</button><button type="button" data-flow="container" aria-pressed="false">容器</button><button type="button" data-flow="data" aria-pressed="false">大数据</button></div><div class="flow" id="flow" aria-live="polite"></div><p id="flow-caption"></p></div>
+</header>
+<section class="summary" id="scope" aria-label="考试题型与学习进度">
+<div class="panel"><div class="caption"><strong>笔试题型</strong><a href="https://github.com/minzhengwang/cloud-bigdata-review/blob/main/%E8%80%83%E7%82%B9%E7%B4%A2%E5%BC%95.md">课件索引</a></div><div class="weights"><div><b>15%</b><span>填空</span></div><div><b>15%</b><span>单选</span></div><div><b>30%</b><span>简答</span></div><div><b>15%</b><span>论述</span></div><div><b>25%</b><span>综合</span></div></div></div>
+<div class="panel"><div class="caption"><strong>章节进度</strong><span id="progress-count" class="muted"></span></div><progress id="progress" max="9" value="0" aria-label="章节进度"></progress><small class="muted" id="storage-status">进度保存于当前浏览器</small></div>
+</section>
+<section id="chapters"><div class="heading"><h2>按章节复习</h2><p>展开考点，完成后勾选</p></div><div class="grid" id="topics"></div></section>
+<section id="practice" class="practice"><div class="heading"><h2>笔试练习</h2><p>自编练习，主观题按要点自评</p></div><div class="toolbar"><label for="filter">题型</label><select id="filter"><option value="">全部题型</option><option>单选</option><option>填空</option><option>简答</option><option>论述</option><option>综合</option></select><span id="question-count" class="muted" aria-live="polite"></span></div><div id="questions"></div></section>
+<noscript><p>需要启用 JavaScript 才能使用交互练习。也可查看<a href="https://github.com/minzhengwang/cloud-bigdata-review/blob/main/%E7%BB%BC%E5%90%88%E9%A2%98%E7%BB%83%E4%B9%A0.md">综合题 Markdown</a>。</p></noscript>
+</main>
+<footer><div class="wrap"><a href="https://share.imubu.com/doc/2Zj4Da2f5h">课程考试大纲</a><a href="https://github.com/minzhengwang/cloud-bigdata-review">GitHub 仓库</a></div></footer>
+<script>
+const flows = {
+  cloud: [['物理资源','虚拟化','云服务'],'服务器、存储和网络归入资源池，按需交付计算等服务。'],
+  container: [['镜像仓库','本地镜像','运行容器'],'拉取镜像后用它创建容器，并通过端口映射开放应用。'],
+  data: [['HDFS','YARN','MapReduce / Spark'],'存储、资源调度与计算各有分工。']
+};
+const topics = [
+  ['cloud','云计算概述','传统 IT、弹性与成本','资源池化使多项业务共享容量。按需供给和弹性伸缩可缩短扩容周期。','论述时写清传统架构的痛点、对应机制和业务场景。','PPT 01 第 4、7、9、11、30、43–44 页'],
+  ['server','服务器基础','分类依据与应用场景','分类题先交代分类依据，再列对应类别。','按外形可比较塔式、机架式和刀片式。','PPT 02 第 12–14 页'],
+  ['storage','存储技术基础','存储池、DAS、NAS、SAN','存储池汇集底层存储资源并按需分配。','DAS 直连主机，NAS 提供文件级共享，SAN 提供块级访问。','PPT 03 第 10–11、16–22、26 页'],
+  ['os','操作系统','openEuler 与文件系统','这门课的 PPT 把 ext4 列为 openEuler 默认文件系统。','分清操作系统和文件系统的作用。','PPT 05 第 20 页'],
+  ['vm','虚拟化','虚拟化类型、KVM、QEMU','比较全虚拟化、半虚拟化和硬件辅助虚拟化时，说明来宾系统与底层虚拟化的配合方式。','KVM 提供内核虚拟化能力，QEMU 提供虚拟机所需的设备模型，Libvirt 提供统一管理接口。','PPT 06 第 8、11–12、15、20–26 页'],
+  ['fc','华为虚拟化平台','FusionCompute、VRM、CNA','FusionCompute 用于虚拟化基础设施管理。VRM 负责集中管理，CNA 节点承载虚拟机运行。','复习部署方式和硬件要求时对照课堂课件。','PPT 07 第 10–11、22–25、29 页'],
+  ['desktop','华为桌面云','FusionAccess、认证与 HDA','桌面集中运行，终端通过网络接入。集中管理可简化桌面交付和维护。','复习各组件职责、身份认证流程和虚拟桌面内 HDA 的用途。','PPT 08 第 13、15–16、24、27、54 页'],
+  ['docker','Docker','镜像、仓库、容器与 Compose','镜像提供运行所需的文件和配置。容器是镜像的运行实例。','记住端口映射的宿主机和容器顺序，以及 Compose 的服务、端口与卷配置。','PPT 09 第 6、8、10、12、18–19 页；LAB5、LAB6'],
+  ['bigdata','大数据','4V、HDFS、调度与计算','4V 包括体量、速度、多样性和价值。NameNode 管元数据，DataNode 存块。','YARN 管理资源和调度，MapReduce 与 Spark 位于计算层。','LAB7 HDFS 基础实操']
+];
+const quiz = [
+  {type:'单选',title:'多个部门需要共享文件目录，最匹配哪种存储？',options:['DAS','NAS','SAN'],correct:1,answer:'NAS 提供网络文件级访问，常见协议有 SMB 和 NFS。'},
+  {type:'单选',title:'在 HDFS 中，哪个组件维护文件元数据和块位置？',options:['DataNode','NodeManager','NameNode'],correct:2,answer:'NameNode 管理元数据。DataNode 存放数据块。'},
+  {type:'单选',title:'主要承担大数据集群资源管理和调度的是哪一层？',options:['HDFS','YARN','Spark'],correct:1,answer:'YARN 负责资源管理和调度，HDFS 负责存储，Spark 属于计算层。'},
+  {type:'填空',title:'给定端口映射 -p 3001:3000，外部浏览器访问宿主机的哪个端口？',expected:'3001',answer:'3001。端口映射从左到右分别是宿主机端口、容器端口。'},
+  {type:'填空',title:'课件中 openEuler 的默认文件系统是什么？',expected:'ext4',answer:'ext4。见《操作系统基础》第 20 页。'},
+  {type:'简答',title:'分别写出 KVM、QEMU 和 Libvirt 的作用。',answer:'KVM 提供 Linux 内核虚拟化能力。QEMU 提供虚拟机的设备模型等能力。Libvirt 提供统一的虚拟化管理接口。'},
+  {type:'简答',title:'FusionCompute 中，VRM 和 CNA 分别做什么？',answer:'VRM 负责集中管理虚拟化资源。CNA 节点提供计算资源并承载虚拟机运行。'},
+  {type:'论述',title:'业务有短期访问高峰时，云计算怎样帮助企业降本增效？',answer:'先写传统固定容量扩容慢、平时易闲置。再说明资源池、按需供给、弹性伸缩和自动化运维。最后举例说明高峰前扩容、高峰后释放资源。'},
+  {type:'综合',title:'为单机直连磁盘、部门共享文件目录、虚拟化集群共享块设备分别选择 DAS、NAS、SAN，并给出依据。',answer:'DAS 用于单机直连，NAS 提供文件级共享，SAN 提供网络块级访问。集群中共享的块设备需要合适的协调机制。'},
+  {type:'综合',title:'LAB5 · 用 Docker 后台启动 linux-command，容器名 linux，发布到宿主机 3001，容器监听 3000。写出命令和验证方法。',answer:'docker run -d --name linux -p 3001:3000 --restart always wcjiang/linux-command:latest。用 docker ps 检查运行状态，在浏览器访问宿主机 3001 端口。'},
+  {type:'综合',title:'LAB6 · 用 Compose 启动 httpd 和 nginx，宿主机分别使用 8081 与 8082，容器内均监听 80。写出服务配置与检查命令。',answer:'在 services 下分别定义 httpd 和 nginx 服务，填写各自镜像和端口列表 "8081:80"、"8082:80"。执行 docker compose up -d，然后用 docker compose ps 检查状态，并访问两个宿主机端口。'},
+  {type:'综合',title:'LAB7 · 以 128 MiB 的块大小上传 200 MiB 文件，结果如何？目标副本数为 3 且只有一个 DataNode 时，每块实际最多几份？',answer:'200 MiB 分成 128 MiB 和 72 MiB 两块。同一个 DataNode 对同一数据块最多存一个副本，因此单节点下每块实际最多一份。用 hdfs dfs -put 上传，在 HDFS 控制台看分块。'}
+];
+const get = id => document.getElementById(id);
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+function renderFlow(key) {
+  const [nodes, caption] = flows[key];
+  get('flow').replaceChildren(...nodes.flatMap((label,index) => index ? [element('b','›'),element('span',label)] : [element('span',label)]));
+  get('flow-caption').textContent = caption;
+  document.querySelectorAll('[data-flow]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.flow === key)));
+}
+document.querySelectorAll('[data-flow]').forEach(button => button.addEventListener('click', () => renderFlow(button.dataset.flow)));
+renderFlow('cloud');
+const key = 'cloud-bigdata-review-progress-v1';
+let completed = new Set();
+try {
+  const saved = JSON.parse(localStorage.getItem(key) || '[]');
+  if (Array.isArray(saved)) completed = new Set(saved.filter(id => topics.some(topic => topic[0] === id)));
+} catch { get('storage-status').textContent = '当前浏览器无法读取已保存的进度'; }
+function refreshProgress() {
+  get('progress').value = completed.size;
+  get('progress-count').textContent = completed.size + ' / ' + topics.length + ' 章';
+}
+for (const [id,title,desc,first,second,source] of topics) {
+  const detail = element('details', undefined, 'topic');
+  const summary = element('summary',title);
+  summary.append(element('small',desc));
+  const body = element('div', undefined, 'body');
+  const list = element('ul');
+  list.append(element('li',first),element('li',second));
+  const label = element('label');
+  const checkbox = element('input'); checkbox.type = 'checkbox'; checkbox.checked = completed.has(id);
+  checkbox.addEventListener('change', () => {
+    if (checkbox.checked) completed.add(id); else completed.delete(id);
+    try { localStorage.setItem(key, JSON.stringify([...completed])); }
+    catch { get('storage-status').textContent = '当前浏览器无法保存进度'; }
+    refreshProgress();
+  });
+  label.append(checkbox,' 已复习');
+  body.append(list,element('small',source,'muted'),label);
+  detail.append(summary,body);
+  get('topics').append(detail);
+}
+refreshProgress();
+const cards = quiz.map((question,index) => {
+  const card = element('article',undefined,'question panel');
+  card.append(element('small',question.type,'muted'),element('h3',question.title));
+  const feedback = element('p',undefined,'note'); feedback.setAttribute('role','status');
+  const answer = element('details',undefined,'answer');
+  answer.append(element('summary','参考答案'),element('p',question.answer));
+  function grade(correct) {
+    feedback.textContent = correct ? '回答正确' : '再试一次，或展开参考答案';
+    feedback.className = correct ? 'note ok' : 'note error';
+    if (correct) answer.open = true;
+  }
+  if (question.options) {
+    const options = element('div',undefined,'options');
+    question.options.forEach((option,i) => {
+      const button = element('button',option); button.type = 'button'; button.setAttribute('aria-pressed','false');
+      button.addEventListener('click',() => {
+        for (const item of options.children) item.setAttribute('aria-pressed',String(item === button));
+        grade(i === question.correct);
+      });
+      options.append(button);
+    });
+    card.append(options,feedback);
+  } else {
+    const form = element('form');
+    const entry = element('textarea');
+    entry.rows = 2;
+    entry.id = 'answer-' + index;
+    entry.setAttribute('aria-label',question.title+' 作答');
+    entry.placeholder = '在这里作答';
+    form.append(entry);
+    if (question.expected) {
+      const check = element('button','检查答案','button'); check.type = 'submit';
+      form.append(check,feedback);
+      form.addEventListener('submit', event => { event.preventDefault(); grade(entry.value.trim().toLowerCase() === question.expected); });
+    } else { form.addEventListener('submit',event => event.preventDefault()); }
+    card.append(form);
+  }
+  card.append(answer);
+  get('questions').append(card);
+  return card;
+});
+function filterQuestions() {
+  const type = get('filter').value;
+  let count = 0;
+  cards.forEach((card,index) => { card.hidden = Boolean(type && quiz[index].type !== type); if (!card.hidden) count++; });
+  get('question-count').textContent = count + ' 道题';
+}
+get('filter').addEventListener('change',filterQuestions);
+filterQuestions();
+</script>
+</body>
+</html>
