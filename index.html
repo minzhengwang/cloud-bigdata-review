@@ -15,13 +15,14 @@
 @media(max-width:820px){.hero{padding:29px;grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{grid-template-columns:1fr}}@media(max-width:490px){.wrap{width:calc(100% - 26px)}nav{gap:13px;font-size:.86rem}.hero{padding:22px}.grid{grid-template-columns:1fr}.heading{display:block}.panel{padding:15px}.diagram{padding:12px}.logo{display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 [hidden]{display:none!important}.button:disabled{opacity:.48;cursor:default}.toolbar label{font-weight:650}.toolbar input{accent-color:var(--blue)}.button.secondary{background:#e8efff;color:var(--ink)}.entry{border:1px solid #9db0c7;border-radius:7px;padding:8px 11px;background:white;color:var(--ink);max-width:100%}.response-form{margin-top:8px}.response-form .button{margin:6px 0 0 7px}.learn-section,.mock-section{margin:34px 0}.learn-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:14px}.learn-layout h3{font-size:1rem;margin:8px 0}.step-list{list-style:none;display:grid;gap:5px;margin:8px 0;padding:0}.step-list li{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;gap:8px;background:#f3f7fc;border-left:4px solid #b8cadd;padding:8px;border-radius:4px}.step-list li+li:before{content:'↓';position:absolute;margin-top:-1.2em;color:#486586}.step-list strong{align-self:center}.step-list li.active-step{background:#e1f7ee;border-color:#1e956e}.exam-section+.exam-section{margin-top:24px}.exam-section h3{border-bottom:1px solid var(--line);padding-bottom:5px}.exam-question{padding:8px 0 13px;border-bottom:1px solid var(--line)}.exam-options{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.exam-options label{display:block}.exam-prompt{font-weight:600}.mock-section select,.learn-section select{color:var(--ink)}.solution-list{margin:5px 0}.coverage{margin:12px 0 0}.coverage summary{cursor:pointer;font-weight:700}.coverage ul{padding-left:21px}.coverage li{padding:4px 0}.quick-links{display:flex;flex-wrap:wrap;gap:8px}.quick-links a{font-weight:650}
 @media(max-width:720px){.learn-layout,.exam-options{grid-template-columns:1fr}.response-form .button{margin-left:0}.response-form input{display:block;margin-bottom:6px}.nav-learn{display:none}}
+.memory-section{margin:32px 0}.memory-toolbar{margin-bottom:14px}.memory-progress{margin-left:auto;font-size:.86rem}.flashcard{border:1px solid #acbfd5;border-radius:14px;background:var(--paper);padding:22px;max-width:800px;margin:auto;box-shadow:0 4px 0 #e2eaf3}.flashcard h3{font-size:clamp(1.13rem,3vw,1.4rem);line-height:1.45;margin:6px 0 14px}.memory-back{background:#eff8f5;border-left:4px solid #2b9678;padding:10px 16px;margin:8px 0 14px;border-radius:6px}.memory-back ul{padding-left:19px;margin:0 0 7px}.memory-back li+li{margin-top:6px}.memory-status{min-height:1.5em;display:block}.memory-buttons{margin:8px 0 0}.memory-buttons .button{min-height:40px}.memory-buttons .button.learned{background:#12694b}.memory-position{font-variant-numeric:tabular-nums}.memory-empty{padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px}.nav-memory{white-space:nowrap}@media(max-width:490px){nav{gap:10px}.nav-learn{display:none}.memory-progress{margin-left:0}.flashcard{padding:15px}}
 </style>
 </head>
 <body>
-<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">章节</a><a class="nav-learn" href="#visual">看图</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
+<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">章节</a><a class="nav-learn" href="#visual">看图</a><a class="nav-memory" href="#memorize">背诵</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
 <main class="wrap">
 <header class="hero">
-<div><h1>云计算与大数据<br>期末复习</h1><p>对照老师的大纲复习九个主题，练 69 道题，再做一套 100 分模拟卷。</p><div class="actions"><a class="button" href="#practice">开始做题</a><a class="button outline" href="#mock">做模拟卷</a></div></div>
+<div><h1>云计算与大数据<br>期末复习</h1><p>对照老师的大纲复习九个主题，练 69 道题，再做一套 100 分模拟卷。</p><div class="actions"><a class="button" href="#memorize">开始背诵</a><a class="button outline" href="#practice">开始做题</a><a class="button outline" href="#mock">做模拟卷</a></div></div>
 <div class="diagram"><h2>系统架构速查</h2><div class="switcher" aria-label="选择架构"><button type="button" data-flow="cloud" aria-pressed="true">云平台</button><button type="button" data-flow="container" aria-pressed="false">容器</button><button type="button" data-flow="data" aria-pressed="false">大数据</button></div><div class="flow" id="flow" aria-live="polite"></div><p id="flow-caption"></p></div>
 </header>
 <section class="summary" id="scope" aria-label="考试题型与学习进度">
@@ -42,6 +43,28 @@
 <li><strong>大数据</strong>　4V、HDFS、YARN、MapReduce 和 Spark 的分层与作用。LAB7 理论部分。</li>
 <li><strong>综合题</strong>　存储组网比较。LAB5 部署 Magic Resume、Stirling-PDF、linux-command。LAB6 的 Compose 定义、httpd/nginx 与 TeamIDE。LAB7 的启动、上传、分块、副本与故障情境。</li>
 </ul></details>
+<section id="memorize" class="memory-section">
+<div class="heading"><h2>背诵知识点</h2><p>先口述，再翻卡核对关键词</p></div>
+<div class="toolbar memory-toolbar">
+<label for="memory-topic">主题</label><select id="memory-topic"><option value="">全部主题</option></select>
+<label for="memory-mode">范围</label><select id="memory-mode"><option value="all">全部卡片</option><option value="pending">待掌握（含未背）</option><option value="again">只背标记重练</option></select>
+<span id="memory-progress" class="muted memory-progress"></span>
+</div>
+<p id="memory-empty" class="memory-empty" hidden>这个范围目前没有可背的卡片。可以切换主题或范围。</p>
+<article id="memory-card" class="flashcard">
+<div class="caption"><small id="memory-label" class="muted"></small><small id="memory-position" class="muted memory-position"></small></div>
+<h3 id="memory-prompt" tabindex="-1"></h3>
+<button id="memory-reveal" type="button" class="button" aria-expanded="false" aria-controls="memory-back">翻看答案</button>
+<div id="memory-back" class="memory-back" hidden><ul id="memory-points"></ul><small id="memory-source" class="muted"></small></div>
+<div class="toolbar memory-buttons" id="memory-rating" hidden>
+<button id="memory-again" type="button" class="button secondary">还要再背</button><button id="memory-known" type="button" class="button learned">已背熟</button>
+</div>
+<div class="toolbar memory-buttons">
+<button id="memory-prev" type="button" class="button secondary">上一张</button><button id="memory-next" type="button" class="button secondary">下一张</button>
+</div>
+</article>
+<small id="memory-status" class="muted memory-status" role="status"></small>
+</section>
 <section id="visual" class="learn-section">
 <div class="heading"><h2>看图推演</h2><p>看一个变化，再用自己的话解释</p></div>
 <div class="learn-layout">
@@ -160,6 +183,579 @@ for (const [index, [id,title,desc,first,second,source]] of topics.entries()) {
   get('topics').append(detail);
 }
 refreshProgress();
+
+const memoryCards = [
+  {
+    "id": "01",
+    "chapter": "云计算概述",
+    "prompt": "传统 IT 面对企业高速发展有哪些短板？",
+    "points": [
+      "业务上线慢；扩展困难；可靠性压力；总拥有成本（TCO）高。",
+      "用大促举例：提前按峰值采购，忙时未必够，闲时又常浪费。"
+    ],
+    "source": "01《云计算概述》PPT 9、43 页"
+  },
+  {
+    "id": "02",
+    "chapter": "云计算概述",
+    "prompt": "用一句话概括云计算。",
+    "points": [
+      "用户通过网络按需使用共享资源池中的计算、存储、网络等服务，资源可以快速供给和释放。"
+    ],
+    "source": "01《云计算概述》PPT 22 页"
+  },
+  {
+    "id": "03",
+    "chapter": "云计算概述",
+    "prompt": "背出云计算五项关键特征。",
+    "points": [
+      "按需自助服务、广泛网络接入、资源池化、快速弹性、服务可计量。"
+    ],
+    "source": "01《云计算概述》PPT 22、28 页"
+  },
+  {
+    "id": "04",
+    "chapter": "云计算概述",
+    "prompt": "怎样回答“云计算为何能降本增效”？",
+    "points": [
+      "降低成本：资源池共享，弹性匹配峰谷，按需开通与计量。",
+      "提高效率：标准化、自动化部署缩短交付周期，集中管理减轻运维压力。",
+      "写场景：业务高峰扩容、结束后释放，并用成本、上线耗时或可用性衡量。"
+    ],
+    "source": "01《云计算概述》PPT 9、22、28、43–44 页"
+  },
+  {
+    "id": "05",
+    "chapter": "云计算概述",
+    "prompt": "IaaS、PaaS、SaaS 分别交付什么？",
+    "points": [
+      "IaaS 交付计算、存储、网络等资源；用户通常管理 OS 与应用。",
+      "PaaS 交付应用运行平台；用户主要部署与维护应用。",
+      "SaaS 交付成品应用；用户按需使用。"
+    ],
+    "source": "01《云计算概述》PPT 30 页"
+  },
+  {
+    "id": "06",
+    "chapter": "云计算概述",
+    "prompt": "私有云、公有云、混合云如何区分？",
+    "points": [
+      "私有云服务单一组织；公有云面向公众或企业用户；混合云把不同云结合成一个整体使用。"
+    ],
+    "source": "01《云计算概述》PPT 31 页"
+  },
+  {
+    "id": "07",
+    "chapter": "服务器基础",
+    "prompt": "按硬件形态，课件列了哪些服务器类别？",
+    "points": [
+      "大型机、小型机、塔式服务器、刀片服务器、机架式服务器。"
+    ],
+    "source": "02《服务器基础》PPT 12–13 页"
+  },
+  {
+    "id": "08",
+    "chapter": "服务器基础",
+    "prompt": "按服务规模，服务器如何分级？",
+    "points": [
+      "从小到大：入门级、工作组级、部门级、企业级。"
+    ],
+    "source": "02《服务器基础》PPT 14 页"
+  },
+  {
+    "id": "09",
+    "chapter": "存储技术基础",
+    "prompt": "存储池是什么？物理盘、存储池、逻辑盘怎么衔接？",
+    "points": [
+      "多块物理盘汇集成统一管理的逻辑容量。",
+      "从存储池创建逻辑盘，对操作系统呈现为可分区、可格式化的磁盘。"
+    ],
+    "source": "03《存储技术基础》PPT 10–11 页"
+  },
+  {
+    "id": "10",
+    "chapter": "存储技术基础",
+    "prompt": "块、文件、对象存储分别访问什么？",
+    "points": [
+      "块：按块读写，如数据库卷。",
+      "文件：按目录和文件访问，如办公共享。",
+      "对象：按键访问对象及元数据，如通过 S3 接口保存图片。"
+    ],
+    "source": "03《存储技术基础》PPT 26 页"
+  },
+  {
+    "id": "11",
+    "chapter": "存储技术基础",
+    "prompt": "DAS 的连接方式和典型场景是什么？",
+    "points": [
+      "存储直接连接主机，提供块级访问；适合单台服务器使用直连磁盘。"
+    ],
+    "source": "03《存储技术基础》PPT 16、22 页"
+  },
+  {
+    "id": "12",
+    "chapter": "存储技术基础",
+    "prompt": "NAS 提供何种访问？常用什么协议？",
+    "points": [
+      "通过网络提供文件级访问。常用 NFS、SMB/CIFS，适合多主机共享目录。"
+    ],
+    "source": "03《存储技术基础》PPT 17–18、22 页"
+  },
+  {
+    "id": "13",
+    "chapter": "存储技术基础",
+    "prompt": "SAN 为主机提供什么？FC-SAN 与 IP-SAN 有何区别？",
+    "points": [
+      "SAN 通过存储网络提供块设备，主机可使用分配的 LUN。",
+      "FC-SAN 使用 FC 网络；IP-SAN 可在以太网上用 iSCSI。"
+    ],
+    "source": "03《存储技术基础》PPT 19–22 页"
+  },
+  {
+    "id": "14",
+    "chapter": "存储技术基础",
+    "prompt": "直连磁盘、部门共享目录、集群共享块设备各选什么？",
+    "points": [
+      "单机直连选 DAS，部门文件共享选 NAS，集群共享块设备选 SAN。",
+      "共享块设备还需要集群软件或合适的文件系统协调。"
+    ],
+    "source": "03《存储技术基础》PPT 16–22 页"
+  },
+  {
+    "id": "15",
+    "chapter": "操作系统",
+    "prompt": "按课堂课件，openEuler 的内核来源与默认文件系统是什么？",
+    "points": [
+      "内核源于 Linux；课堂课件列出的默认文件系统是 Ext4。"
+    ],
+    "source": "05《操作系统基础》PPT 20 页"
+  },
+  {
+    "id": "16",
+    "chapter": "虚拟化",
+    "prompt": "虚拟化的核心目标是什么？",
+    "points": [
+      "抽象物理资源，解除上层系统与具体硬件的紧耦合。",
+      "通过资源池统一分配，使工作负载可共享基础资源并保持隔离。"
+    ],
+    "source": "06《虚拟化技术介绍》PPT 5–6 页"
+  },
+  {
+    "id": "17",
+    "chapter": "虚拟化",
+    "prompt": "解释 Host、Guest、Hypervisor 三个术语。",
+    "points": [
+      "Host 是运行虚拟机的主机或宿主环境；Guest 是虚拟机或其来宾系统；Hypervisor（VMM）是提供与管理虚拟机运行环境的虚拟化层。"
+    ],
+    "source": "06《虚拟化技术介绍》PPT 6 页"
+  },
+  {
+    "id": "18",
+    "chapter": "虚拟化",
+    "prompt": "全虚拟化、半虚拟化、硬件辅助虚拟化怎样区分？",
+    "points": [
+      "传统软件全虚拟化可运行未修改的 Guest OS，但模拟有开销。",
+      "半虚拟化需要 Guest OS 配合 VMM。",
+      "硬件辅助利用处理器扩展，使未修改的来宾系统高效运行。"
+    ],
+    "source": "06《虚拟化技术介绍》PPT 8、11–12 页"
+  },
+  {
+    "id": "19",
+    "chapter": "虚拟化",
+    "prompt": "KVM、QEMU、Libvirt 的分工是什么？",
+    "points": [
+      "KVM 在 Linux 内核中提供 CPU、内存虚拟化能力。",
+      "QEMU 在用户态提供虚拟 I/O 设备模型。",
+      "Libvirt 提供统一管理接口，virsh 可通过它管理虚拟机。"
+    ],
+    "source": "06《虚拟化技术介绍》PPT 20–24 页"
+  },
+  {
+    "id": "20",
+    "chapter": "虚拟化",
+    "prompt": "KVM 的三种运行模式是什么？来宾 I/O 可能如何处理？",
+    "points": [
+      "用户模式运行 QEMU，内核模式运行 KVM，客户模式执行 Guest OS。",
+      "需要模拟的 I/O 可触发客户模式退出，再由用户态 QEMU 处理。"
+    ],
+    "source": "06《虚拟化技术介绍》PPT 22–23 页"
+  },
+  {
+    "id": "21",
+    "chapter": "华为虚拟化平台",
+    "prompt": "FusionCompute 的定位是什么？",
+    "points": [
+      "将计算、存储、网络资源虚拟化，对虚拟资源、业务资源和用户资源集中管理。"
+    ],
+    "source": "07《华为虚拟化平台介绍》PPT 7、10 页"
+  },
+  {
+    "id": "22",
+    "chapter": "华为虚拟化平台",
+    "prompt": "VRM 和 CNA 的职责如何区分？",
+    "points": [
+      "VRM 面向集群集中管理，向运维人员提供管理界面。",
+      "CNA 位于计算节点，提供虚拟计算，管理节点上的虚拟机和资源。"
+    ],
+    "source": "07《华为虚拟化平台介绍》PPT 10–11、29 页"
+  },
+  {
+    "id": "23",
+    "chapter": "华为虚拟化平台",
+    "prompt": "VRM 可以怎么部署？课件推荐哪一种？",
+    "points": [
+      "VRM 可运行在虚拟机或独立物理服务器上，课件推荐虚拟化部署。",
+      "采用主备时，将主备 VRM 虚机放在不同物理主机。"
+    ],
+    "source": "07《华为虚拟化平台介绍》PPT 22–25 页"
+  },
+  {
+    "id": "24",
+    "chapter": "华为虚拟化平台",
+    "prompt": "课件中的 CNA 硬件要求有哪些？",
+    "points": [
+      "CPU 支持硬件虚拟化并在 BIOS 中开启。",
+      "课堂版本：内存大于 8 GB，推荐至少 48 GB。",
+      "计算节点本地盘：x86 大于 90 GB，ARM 大于 110 GB。"
+    ],
+    "source": "07《华为虚拟化平台介绍》PPT 19 页"
+  },
+  {
+    "id": "25",
+    "chapter": "华为桌面云",
+    "prompt": "FusionAccess 与 FusionCompute 在桌面云中各管什么？",
+    "points": [
+      "FusionAccess 处理终端接入、桌面与会话管理；FusionCompute 提供底层计算、网络和存储虚拟化。"
+    ],
+    "source": "08《桌面云解决方案概述》PPT 9–10、15 页"
+  },
+  {
+    "id": "26",
+    "chapter": "华为桌面云",
+    "prompt": "桌面云常见四项价值是什么？",
+    "points": [
+      "数据集中、更易管理；可从不同终端接入；集中运维；故障时桌面可较快恢复。"
+    ],
+    "source": "08《桌面云解决方案概述》PPT 13 页"
+  },
+  {
+    "id": "27",
+    "chapter": "华为桌面云",
+    "prompt": "登录时 WI、AD、HDC 的顺序和作用分别是什么？",
+    "points": [
+      "WI 提供网页入口，将登录信息交给 AD 验证。",
+      "通过验证后，WI 展示 HDC 提供的桌面列表；HDC 管理用户与桌面的关联。"
+    ],
+    "source": "08《桌面云解决方案概述》PPT 15–16、20 页"
+  },
+  {
+    "id": "28",
+    "chapter": "华为桌面云",
+    "prompt": "vLB 和 vAG 分别做什么？",
+    "points": [
+      "vLB 对访问 WI 的请求做负载均衡。",
+      "vAG 用作桌面接入网关，也支持自助维护接入。"
+    ],
+    "source": "08《桌面云解决方案概述》PPT 17–18 页"
+  },
+  {
+    "id": "29",
+    "chapter": "华为桌面云",
+    "prompt": "ITA、TCM、License 服务器是什么？",
+    "points": [
+      "ITA 提供虚拟桌面管理接口，并与 HDC 和 FusionCompute 协同。",
+      "TCM 用来管理瘦终端；License 服务器负责许可证管理和发放。"
+    ],
+    "source": "08《桌面云解决方案概述》PPT 19、21–22 页"
+  },
+  {
+    "id": "30",
+    "chapter": "华为桌面云",
+    "prompt": "HDA 装在哪？它与 HDP 有何关系？",
+    "points": [
+      "HDA 装在用户虚拟桌面里，提供桌面连接服务。",
+      "终端通过 HDP 连接到虚拟桌面，有赖于桌面内的 HDA 支持。"
+    ],
+    "source": "08《桌面云解决方案概述》PPT 24、27 页"
+  },
+  {
+    "id": "31",
+    "chapter": "Docker",
+    "prompt": "镜像、容器、镜像仓库是什么关系？",
+    "points": [
+      "镜像是打包了应用和依赖的模板；容器是镜像的运行实例；镜像仓库存储和分发镜像。"
+    ],
+    "source": "09《Docker技术原理》PPT 8、10、18–19 页"
+  },
+  {
+    "id": "32",
+    "chapter": "Docker",
+    "prompt": "容器为什么通常比虚拟机轻？",
+    "points": [
+      "容器通常共享宿主机内核，应用以宿主机进程运行。",
+      "VM 通常运行自己的 Guest OS 内核，并通过 Hypervisor 使用虚拟硬件。"
+    ],
+    "source": "09《Docker技术原理》PPT 10–12 页"
+  },
+  {
+    "id": "33",
+    "chapter": "Docker",
+    "prompt": "namespace 和 cgroups 各自管什么？",
+    "points": [
+      "namespace 隔离进程、网络等视图；cgroups 对 CPU、内存等资源进行管理和限制。"
+    ],
+    "source": "09《Docker技术原理》PPT 12 页"
+  },
+  {
+    "id": "34",
+    "chapter": "Docker",
+    "prompt": "公共镜像仓库和私有镜像仓库有何区别？",
+    "points": [
+      "公共仓库提供公开镜像分发服务；私有仓库面向受授权的组织、项目或用户。"
+    ],
+    "source": "09《Docker技术原理》PPT 19 页"
+  },
+  {
+    "id": "35",
+    "chapter": "大数据",
+    "prompt": "4V 分别是什么？",
+    "points": [
+      "Volume 体量大、Velocity 产生或处理速度快、Variety 类型多样、Value 往往需要从大量数据中提炼有效信息。"
+    ],
+    "source": "LAB7 指导 1.1"
+  },
+  {
+    "id": "36",
+    "chapter": "大数据",
+    "prompt": "大数据平台三层分别是什么？",
+    "points": [
+      "HDFS 存储层保存数据；YARN 资源调度层分配资源；MapReduce、Spark 属于计算层。"
+    ],
+    "source": "LAB7 指导 2.1–2.3"
+  },
+  {
+    "id": "37",
+    "chapter": "大数据",
+    "prompt": "NameNode 和 DataNode 分别保存什么？",
+    "points": [
+      "NameNode 管元数据，如目录、文件和块位置；DataNode 保存真实数据块，并上报块信息。"
+    ],
+    "source": "LAB7 指导 2.1"
+  },
+  {
+    "id": "38",
+    "chapter": "大数据",
+    "prompt": "Map、Shuffle 和 Reduce 怎样配合做词频统计？",
+    "points": [
+      "Map 读取数据并产生词和局部计数；Shuffle 按词归组；Reduce 汇总每个词的计数。",
+      "Map 任务尽量靠近数据，减少搬运输入。"
+    ],
+    "source": "LAB7 指导 2.3；Shuffle 为流程补充"
+  },
+  {
+    "id": "39",
+    "chapter": "LAB5",
+    "prompt": "单容器部署的基本命令顺序是什么？",
+    "points": [
+      "docker pull 获取镜像；docker run -d --name 名称 -p 宿主端口:容器端口 镜像 启动；docker ps 查状态；浏览器访问宿主端口。"
+    ],
+    "source": "LAB5 指导 部署步骤"
+  },
+  {
+    "id": "40",
+    "chapter": "LAB5",
+    "prompt": "命令查询站为什么写 -p 3001:3000？",
+    "points": [
+      "浏览器访问宿主机 3001；Docker 把请求转发给容器 3000；应用继续监听容器内原端口。"
+    ],
+    "source": "LAB5 指导 linux-command"
+  },
+  {
+    "id": "41",
+    "chapter": "LAB5",
+    "prompt": "Magic Resume、Stirling-PDF 分别验证什么？",
+    "points": [
+      "Magic Resume 示例用 3000 端口，生成简历并导出 PDF。",
+      "Stirling-PDF 示例用 8080 端口，上传 PDF 并转换为 Word。"
+    ],
+    "source": "LAB5 指导 两个应用部署示例"
+  },
+  {
+    "id": "42",
+    "chapter": "LAB6",
+    "prompt": "Compose YAML 中 services、image、ports、volumes 各表示什么？",
+    "points": [
+      "services 定义服务；image 指定镜像；ports 定义宿主与容器端口映射；volumes 定义挂载。",
+      "绑定挂载的路径顺序是宿主机路径:容器路径。"
+    ],
+    "source": "LAB6 指导 YAML 配置结构"
+  },
+  {
+    "id": "43",
+    "chapter": "LAB6",
+    "prompt": "如何用 Compose 同时部署 httpd 和 nginx？",
+    "points": [
+      "在 services 写两个服务，镜像分别为 httpd:latest 和 nginx:latest。",
+      "课堂例子分别映射 8081:80、8082:80。",
+      "docker compose up -d 后用 ps 查看，再访问两个宿主端口。"
+    ],
+    "source": "LAB6 指导 双服务部署"
+  },
+  {
+    "id": "44",
+    "chapter": "LAB6",
+    "prompt": "TeamIDE 的端口与数据目录怎样配？",
+    "points": [
+      "映射 21080:21080。把宿主目录 /data/teamide/data 挂到 /opt/teamide/data。",
+      "启动后检查状态并访问 21080，按实验步骤查初始化账号信息。"
+    ],
+    "source": "LAB6 指导 TeamIDE 实战"
+  },
+  {
+    "id": "45",
+    "chapter": "LAB6",
+    "prompt": "Compose 的 up -d、stop、down、logs 各做什么？",
+    "points": [
+      "up -d 创建并后台启动；stop 停止且保留容器；down 停止并移除相关服务容器与项目网络；logs 查看服务日志。"
+    ],
+    "source": "LAB6 指导 常用命令"
+  },
+  {
+    "id": "46",
+    "chapter": "LAB7",
+    "prompt": "课堂 HDFS 实验如何启动并验证服务？",
+    "points": [
+      "导入 lab7.tar，按指导创建 hadoop 容器并发布端口。",
+      "用 docker ps 检查容器，浏览器访问 9870，确认 Web 控制台显示存活 DataNode。"
+    ],
+    "source": "LAB7 指导 HDFS 分布式存储体验"
+  },
+  {
+    "id": "47",
+    "chapter": "LAB7",
+    "prompt": "进入 Hadoop 容器后，如何上传文件到 HDFS？",
+    "points": [
+      "先在宿主机 docker exec -it hadoop bash。",
+      "容器内 hdfs dfs -mkdir -p /user/root，再 hdfs dfs -put 本地路径 /user/root/，用 hdfs dfs -ls /user/root 或网页核对。"
+    ],
+    "source": "LAB7 指导 上传文件实操"
+  },
+  {
+    "id": "48",
+    "chapter": "LAB7",
+    "prompt": "200 MiB 的文件按 128 MiB 分块，结果是什么？",
+    "points": [
+      "两个块，实际数据量为 128 MiB 和 72 MiB。块尺寸是配置值，尾块只保存剩余内容。"
+    ],
+    "source": "LAB7 指导 观察分块；分块结果已校正"
+  },
+  {
+    "id": "49",
+    "chapter": "LAB7",
+    "prompt": "目标副本数为 3、只有一台 DataNode 时实际有几份？",
+    "points": [
+      "对每个数据块，最多实际一份。目标副本数是期望配置，取决于是否有足够的不同节点。",
+      "多节点环境中若有健康副本，客户端可以读它，NameNode 可以安排补副本。"
+    ],
+    "source": "LAB7 指导 副本验证与思考题"
+  },
+  {
+    "id": "50",
+    "chapter": "大数据",
+    "prompt": "YARN 的 ResourceManager 与 NodeManager 如何分工？",
+    "points": [
+      "ResourceManager 做集群级资源管理与调度；NodeManager 管理所在节点上的资源并汇报运行状态。"
+    ],
+    "source": "LAB7 指导 2.2"
+  }
+];
+const memoryKey = storePrefix + 'memory-v1';
+const savedMemory = read(memoryKey, {});
+const memoryRatings = savedMemory && typeof savedMemory === 'object' ? savedMemory : {};
+let activeMemory = [];
+let memoryIndex = 0;
+let memoryRevealed = false;
+for (const name of new Set(memoryCards.map(card => card.chapter))) get('memory-topic').append(element('option',name));
+
+function memoryProgress() {
+  const topic = get('memory-topic').value;
+  const scope = memoryCards.filter(card => !topic || card.chapter === topic);
+  const mastered = scope.filter(card => memoryRatings[card.id] === 'known').length;
+  const repeat = scope.filter(card => memoryRatings[card.id] === 'again').length;
+  get('memory-progress').textContent = '已背熟 ' + mastered + '/' + scope.length + ' 张 · 待重练 ' + repeat + ' 张';
+}
+
+function renderMemory(focusPrompt = false) {
+  memoryProgress();
+  const card = activeMemory[memoryIndex];
+  get('memory-empty').hidden = Boolean(card);
+  get('memory-card').hidden = !card;
+  if (!card) return;
+  const rating = memoryRatings[card.id];
+  const state = rating === 'known' ? '已背熟' : rating === 'again' ? '待重练' : '未背';
+  get('memory-label').textContent = card.chapter + ' · ' + state;
+  get('memory-position').textContent = (memoryIndex + 1) + ' / ' + activeMemory.length;
+  get('memory-prompt').textContent = card.prompt;
+  get('memory-points').replaceChildren(...card.points.map(point => element('li',point)));
+  get('memory-source').textContent = card.source;
+  const reveal = get('memory-reveal');
+  reveal.textContent = memoryRevealed ? '盖住答案' : '翻看答案';
+  reveal.setAttribute('aria-expanded',String(memoryRevealed));
+  get('memory-back').hidden = !memoryRevealed;
+  get('memory-rating').hidden = !memoryRevealed;
+  get('memory-prev').disabled = memoryIndex === 0;
+  get('memory-next').disabled = memoryIndex === activeMemory.length - 1;
+  if (focusPrompt) get('memory-prompt').focus({preventScroll:true});
+}
+
+function loadMemory(oldIndex = 0, preferredId = null, focusPrompt = false) {
+  const topic = get('memory-topic').value;
+  const mode = get('memory-mode').value;
+  activeMemory = memoryCards.filter(card => {
+    if (topic && card.chapter !== topic) return false;
+    if (mode === 'again') return memoryRatings[card.id] === 'again';
+    if (mode === 'pending') return memoryRatings[card.id] !== 'known';
+    return true;
+  });
+  const nextIndex = activeMemory.findIndex(card => card.id === preferredId);
+  memoryIndex = nextIndex >= 0 ? nextIndex : Math.max(0, Math.min(oldIndex, activeMemory.length - 1));
+  memoryRevealed = false;
+  renderMemory(focusPrompt);
+}
+
+function flipMemory() {
+  memoryRevealed = !memoryRevealed;
+  renderMemory();
+}
+
+function turnMemory(offset) {
+  memoryIndex += offset;
+  memoryRevealed = false;
+  get('memory-status').textContent = '';
+  renderMemory(true);
+}
+
+function markMemory(rating) {
+  const card = activeMemory[memoryIndex];
+  if (!card || !memoryRevealed) return;
+  const next = activeMemory[memoryIndex + 1];
+  memoryRatings[card.id] = rating;
+  save(memoryKey,memoryRatings);
+  get('memory-status').textContent = rating === 'known' ? '已标记为背熟' : '已加入重练';
+  loadMemory(memoryIndex + 1, next?.id, true);
+}
+
+for (const id of ['memory-topic','memory-mode']) get(id).addEventListener('change',() => {
+  get('memory-status').textContent = '';
+  loadMemory();
+});
+get('memory-reveal').addEventListener('click',flipMemory);
+get('memory-prev').addEventListener('click',() => turnMemory(-1));
+get('memory-next').addEventListener('click',() => turnMemory(1));
+get('memory-known').addEventListener('click',() => markMemory('known'));
+get('memory-again').addEventListener('click',() => markMemory('again'));
+loadMemory();
 
 const diagrams = {
   port: {
