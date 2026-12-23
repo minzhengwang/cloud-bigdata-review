@@ -16,17 +16,18 @@
 [hidden]{display:none!important}.button:disabled{opacity:.48;cursor:default}.toolbar label{font-weight:650}.toolbar input{accent-color:var(--blue)}.button.secondary{background:#e8efff;color:var(--ink)}.entry{border:1px solid #9db0c7;border-radius:7px;padding:8px 11px;background:white;color:var(--ink);max-width:100%}.response-form{margin-top:8px}.response-form .button{margin:6px 0 0 7px}.learn-section,.mock-section{margin:34px 0}.learn-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:14px}.learn-layout h3{font-size:1rem;margin:8px 0}.step-list{list-style:none;display:grid;gap:5px;margin:8px 0;padding:0}.step-list li{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;gap:8px;background:#f3f7fc;border-left:4px solid #b8cadd;padding:8px;border-radius:4px}.step-list li+li:before{content:'↓';position:absolute;margin-top:-1.2em;color:#486586}.step-list strong{align-self:center}.step-list li.active-step{background:#e1f7ee;border-color:#1e956e}.exam-section+.exam-section{margin-top:24px}.exam-section h3{border-bottom:1px solid var(--line);padding-bottom:5px}.exam-question{padding:8px 0 13px;border-bottom:1px solid var(--line)}.exam-options{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.exam-options label{display:block}.exam-prompt{font-weight:600}.mock-section select,.learn-section select{color:var(--ink)}.solution-list{margin:5px 0}.coverage{margin:12px 0 0}.coverage summary{cursor:pointer;font-weight:700}.coverage ul{padding-left:21px}.coverage li{padding:4px 0}.quick-links{display:flex;flex-wrap:wrap;gap:8px}.quick-links a{font-weight:650}
 @media(max-width:720px){.learn-layout,.exam-options{grid-template-columns:1fr}.response-form .button{margin-left:0}.response-form input{display:block;margin-bottom:6px}.nav-learn{display:none}}
 .memory-section{margin:32px 0}.memory-toolbar{margin-bottom:14px}.memory-progress{margin-left:auto;font-size:.86rem}.flashcard{border:1px solid #acbfd5;border-radius:14px;background:var(--paper);padding:22px;max-width:800px;margin:auto;box-shadow:0 4px 0 #e2eaf3}.flashcard h3{font-size:clamp(1.13rem,3vw,1.4rem);line-height:1.45;margin:6px 0 14px}.memory-back{background:#eff8f5;border-left:4px solid #2b9678;padding:10px 16px;margin:8px 0 14px;border-radius:6px}.memory-back ul{padding-left:19px;margin:0 0 7px}.memory-back li+li{margin-top:6px}.memory-status{min-height:1.5em;display:block}.memory-buttons{margin:8px 0 0}.memory-buttons .button{min-height:40px}.memory-buttons .button.learned{background:#12694b}.memory-position{font-variant-numeric:tabular-nums}.memory-empty{padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px}.nav-memory{white-space:nowrap}@media(max-width:490px){nav{gap:10px}.nav-learn{display:none}.memory-progress{margin-left:0}.flashcard{padding:15px}}
+.handbook-section{margin:32px 0}.handbook-links{margin:13px 0 16px}.handbook-links a{padding:4px 10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:#f3f7fc}.handbook-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.handbook-list .answer{margin:0;align-self:start}.handbook-list ul{padding-left:18px;margin:7px 0}.handbook-split{margin-top:21px}.handbook-split .answer p{margin-top:7px}.handbook-split ol{margin:8px 0;padding-left:24px}.handbook-split>.toolbar{margin-top:10px}.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.storage-table{width:100%;min-width:600px;border-collapse:collapse;text-align:left}.storage-table caption{text-align:left;padding:5px 9px;background:#f4f7fb}.storage-table th,.storage-table td{padding:8px;vertical-align:top;border:1px solid var(--line)}.storage-table th{background:#eaf0fa}.storage-table td label{display:flex;gap:4px;align-items:center;margin:4px 0}.storage-table input{width:100%;min-width:0;border:1px solid #9db0c7;border-radius:5px;padding:4px;color:var(--ink);background:white}.storage-table .filled-ok{border-color:var(--good);background:#eef8f3}.storage-table .filled-error{border-color:var(--bad);background:#fff1ef}.storage-tools{margin-top:9px}.storage-tools .note{flex:1;min-width:125px}@media(max-width:670px){.handbook-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">章节</a><a class="nav-learn" href="#visual">看图</a><a class="nav-memory" href="#memorize">背诵</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
+<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">章节</a><a class="nav-learn" href="#handbook">重点手册</a><a class="nav-memory" href="#memorize">背诵</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
 <main class="wrap">
 <header class="hero">
-<div><h1>云计算与大数据<br>期末复习</h1><p>对照老师的大纲复习九个主题，练 69 道题，再做一套 100 分模拟卷。</p><div class="actions"><a class="button" href="#memorize">开始背诵</a><a class="button outline" href="#practice">开始做题</a><a class="button outline" href="#mock">做模拟卷</a></div></div>
+<div><h1>云计算与大数据<br>期末复习</h1><p>对照老师的大纲复习九个主题，练 88 道题，再做一套 100 分模拟卷。</p><div class="actions"><a class="button" href="#memorize">开始背诵</a><a class="button outline" href="#practice">开始做题</a><a class="button outline" href="#mock">做模拟卷</a></div></div>
 <div class="diagram"><h2>系统架构速查</h2><div class="switcher" aria-label="选择架构"><button type="button" data-flow="cloud" aria-pressed="true">云平台</button><button type="button" data-flow="container" aria-pressed="false">容器</button><button type="button" data-flow="data" aria-pressed="false">大数据</button></div><div class="flow" id="flow" aria-live="polite"></div><p id="flow-caption"></p></div>
 </header>
 <section class="summary" id="scope" aria-label="考试题型与学习进度">
-<div class="panel"><div class="caption"><strong>笔试题型</strong><a href="https://github.com/minzhengwang/cloud-bigdata-review/blob/main/%E8%80%83%E7%82%B9%E7%B4%A2%E5%BC%95.md">课件索引</a></div><div class="weights"><div><b>15%</b><span>填空</span></div><div><b>15%</b><span>单选</span></div><div><b>30%</b><span>简答</span></div><div><b>15%</b><span>论述</span></div><div><b>25%</b><span>综合</span></div></div></div>
+<div class="panel"><div class="caption"><strong>笔试题型</strong><a href="#handbook">同学整理的重点手册</a></div><div class="weights"><div><b>15%</b><span>填空</span></div><div><b>15%</b><span>单选</span></div><div><b>30%</b><span>简答</span></div><div><b>15%</b><span>论述</span></div><div><b>25%</b><span>综合</span></div></div></div>
 <div class="panel"><div class="caption"><strong>章节进度</strong><span id="progress-count" class="muted"></span></div><progress id="progress" max="9" value="0" aria-label="章节进度"></progress><small class="muted" id="storage-status">进度保存于当前浏览器</small></div>
 </section>
 <section id="chapters"><div class="heading"><h2>按章节复习</h2><p>展开考点，完成后勾选</p></div><div class="grid" id="topics"></div></section>
@@ -43,6 +44,32 @@
 <li><strong>大数据</strong>　4V、HDFS、YARN、MapReduce 和 Spark 的分层与作用。LAB7 理论部分。</li>
 <li><strong>综合题</strong>　存储组网比较。LAB5 部署 Magic Resume、Stirling-PDF、linux-command。LAB6 的 Compose 定义、httpd/nginx 与 TeamIDE。LAB7 的启动、上传、分块、副本与故障情境。</li>
 </ul></details>
+<section id="handbook" class="handbook-section">
+<div class="heading"><h2>同学整理的重点手册</h2><p>11 道简答、2 个论述方向、2 组存储填表</p></div>
+<div class="panel">
+<p class="muted">根据同学提供的《云计算与大数据考试复习手册（题型背诵版）》重新整理。手册引用了课堂录音，下面的优先顺序和「10 空」练法参考这份转述；录音与卷面细则暂未独立核实。</p>
+<div class="toolbar handbook-links"><a href="#handbook-short">优先简答</a><a href="#handbook-essay">论述框架</a><a href="#storage-fill">存储填表</a><a href="#memorize">背诵卡</a><a href="#visual">看图推演</a></div>
+<section id="handbook-short"><h3>11 道优先简答</h3><div id="handbook-short-list" class="handbook-list"></div></section>
+<section id="handbook-essay" class="handbook-split"><h3>两个论述方向</h3>
+<details class="answer"><summary>传统 IT 架构为什么难跟上企业高速发展？</summary>
+<p>开头先点明用户、流量和数据增长使交付、容量和可靠性承压。正文用「原因 → 业务后果」展开：</p>
+<ol><li>采购周期长，业务上线要等设备到货与调试。</li><li>集中式单机纵向扩展受硬件规格限制。</li><li>独立设备故障时，业务接管与恢复更困难。</li><li>设备和工具多，部署、监控和更新更费人力。</li><li>单设备的磁盘或网络吞吐可能成为 I/O 瓶颈。</li><li>按峰值采购会闲置资源，推高总拥有成本。</li></ol>
+<p>结尾回到题目，指出池化、统一管理和弹性供给分别应对哪些问题。</p><small class="muted">01《云计算概述》PPT 9 页及备注；同学手册</small>
+</details>
+<details class="answer"><summary>云计算如何帮助企业降本增效？</summary>
+<p>先交代共享资源池和软件管理，再把五项特征各写成「动作 → 效果」：</p>
+<ol><li>按需自助：业务方用模板申请，缩短交付等待。</li><li>广泛网络接入：多部门和多终端共享统一服务，减少重复部署。</li><li>资源池化：动态分配与回收，减少低负载下的资源闲置。</li><li>快速弹性：高峰加容量，低谷释放，兼顾响应和成本。</li><li>可计量服务：跟踪计算、存储、带宽用量，核算并优化成本。</li></ol>
+<p>用电商大促串起五点。开通、扩容、释放之后，用上线耗时、峰值响应和单位订单成本检验收益。</p><small class="muted">01《云计算概述》PPT 28 页及备注；同学手册</small>
+</details></section>
+<section id="storage-fill" class="handbook-split"><h3>存储组网十空练习</h3><p class="muted">按 PPT 第 22 页的表述练习。两组分别练传输与场景、优点与局限。</p>
+<div class="toolbar"><label for="storage-round">练习</label><select id="storage-round"><option value="basic">传输、访问和场景</option><option value="tradeoff">优点与局限</option></select></div>
+<form id="storage-form">
+<div class="table-scroll" tabindex="0" aria-label="可横向滚动的存储组网填空表"><table class="storage-table"><caption class="muted">对照 03《存储技术基础》PPT 22 页</caption><thead><tr><th scope="col">比较项</th><th scope="col">DAS</th><th scope="col">NAS</th><th scope="col">FC-SAN</th><th scope="col">IP-SAN</th></tr></thead><tbody id="storage-body"></tbody></table></div>
+<div class="toolbar storage-tools"><button class="button" type="submit">检查十空</button><button class="button secondary" type="button" id="storage-reset">清空这一组</button><span class="note" id="storage-result" role="status"></span></div>
+</form>
+<details class="answer" id="storage-answer" hidden><summary>查看本组答案</summary><ol id="storage-answer-list"></ol></details>
+</section>
+</div></section>
 <section id="memorize" class="memory-section">
 <div class="heading"><h2>背诵知识点</h2><p>先口述，再翻卡核对关键词</p></div>
 <div class="toolbar memory-toolbar">
@@ -78,7 +105,7 @@
 <details class="answer" id="predict-details"><summary>对照推理</summary><p id="predict-answer"></p></details>
 </div></div></section>
 <section id="practice" class="practice">
-<div class="heading"><h2>笔试题库</h2><p>69 道自编练习，答案附材料出处</p></div>
+<div class="heading"><h2>笔试题库</h2><p>88 道练习，可查看材料出处</p></div>
 <div class="toolbar">
 <label for="topic-filter">主题</label><select id="topic-filter"><option value="">全部主题</option></select>
 <label for="filter">题型</label><select id="filter"><option value="">全部题型</option><option>单选</option><option>填空</option><option>简答</option><option>论述</option><option>综合</option></select>
@@ -670,6 +697,101 @@ const memoryCards = [
     "source": "LAB7 指导 2.2"
   }
 ];
+memoryCards.push(...[
+  {
+    "id": "51",
+    "chapter": "云计算概述",
+    "prompt": "传统 IT 的六项挑战如何完整背出？",
+    "points": [
+      "上线慢、扩展难、可靠性保障难、运维管理复杂、单设备性能瓶颈、资源利用率低与总拥有成本高。"
+    ],
+    "source": "01 PPT 9 页及备注；同学手册"
+  },
+  {
+    "id": "52",
+    "chapter": "云计算概述",
+    "prompt": "Cloud 1.0、2.0、3.0 分别围绕什么？",
+    "points": [
+      "1.0 虚拟化；2.0 资源，基础设施标准化和自动化；3.0 应用，敏捷开发与全生命周期。"
+    ],
+    "source": "01 PPT 26 页及备注"
+  },
+  {
+    "id": "53",
+    "chapter": "虚拟化",
+    "prompt": "虚拟化的四个特点是什么？",
+    "points": [
+      "分区、隔离、封装、相对于硬件独立。",
+      "分区是划分资源；隔离是保持独立运行环境；封装是以文件保存环境；硬件独立使虚拟机能在兼容主机间迁移。"
+    ],
+    "source": "06 PPT 9 页"
+  },
+  {
+    "id": "54",
+    "chapter": "华为桌面云",
+    "prompt": "VDI 与 IDV 各在哪里计算和存数据？",
+    "points": [
+      "VDI 计算与数据在云端；IDV 镜像可集中管理，计算与数据主要在终端。"
+    ],
+    "source": "08 PPT 7 页"
+  },
+  {
+    "id": "55",
+    "chapter": "华为桌面云",
+    "prompt": "GaussDB 和 License 服务器分别服务什么？",
+    "points": [
+      "GaussDB 为 ITA、HDC 提供数据库；License 服务器管理和发放客户端连接所需的许可。"
+    ],
+    "source": "08 PPT 22–23 页"
+  },
+  {
+    "id": "56",
+    "chapter": "Docker",
+    "prompt": "两个容器用同一镜像运行，改动保存在哪里？",
+    "points": [
+      "无额外挂载时，分别进入各自的可写层，基础镜像仍可共享。",
+      "用卷或绑定挂载可让数据保存于容器可写层之外。"
+    ],
+    "source": "09 PPT 10、18 页；同学手册"
+  },
+  {
+    "id": "57",
+    "chapter": "大数据",
+    "prompt": "HDFS 客户端读文件的两步是什么？",
+    "points": [
+      "先向 NameNode 请求块位置，再向 DataNode 直接读取数据。"
+    ],
+    "source": "LAB7 指导 2.1；Apache HDFS 架构文档"
+  },
+  {
+    "id": "58",
+    "chapter": "大数据",
+    "prompt": "HDFS 多副本写入为什么叫管道？",
+    "points": [
+      "客户端取得目标节点后把数据送到第一个 DataNode，随后节点间转送并返回确认。"
+    ],
+    "source": "同学手册第 10 题；Apache HDFS 架构文档"
+  },
+  {
+    "id": "59",
+    "chapter": "大数据",
+    "prompt": "ApplicationMaster 负责什么？",
+    "points": [
+      "为单个应用申请资源、协调运行；ResourceManager 做集群级资源管理；NodeManager 管本节点。"
+    ],
+    "source": "同学手册第 11 题；Apache MapReduce 文档"
+  },
+  {
+    "id": "60",
+    "chapter": "存储技术基础",
+    "prompt": "四种组网按课件表的典型应用是什么？",
+    "points": [
+      "DAS：任何；NAS：文件服务器；FC-SAN：数据库应用；IP-SAN：视频监控。",
+      "这是课件表的典型栏。实际选型还要根据连接方式、文件或块访问等约束。"
+    ],
+    "source": "03 PPT 22 页"
+  }
+]);
 const memoryKey = storePrefix + 'memory-v1';
 const savedMemory = read(memoryKey, {});
 const memoryRatings = savedMemory && typeof savedMemory === 'object' ? savedMemory : {};
@@ -817,6 +939,251 @@ get('retell').value = read(storePrefix + 'retell-' + lesson, '');
 get('retell').addEventListener('input', event => save(storePrefix + 'retell-' + lesson, event.target.value));
 showLesson();
 
+quiz.push(...[
+  {
+    "id": "h1",
+    "topic": "云计算",
+    "type": "填空",
+    "title": "Cloud 1.0、2.0、3.0 分别强调虚拟化、资源和____。",
+    "expected": [
+      "应用",
+      "应用云化"
+    ],
+    "answer": "1.0 重虚拟化，2.0 重资源交付，3.0 重应用敏捷与生命周期。",
+    "source": "01 PPT 26 页及备注"
+  },
+  {
+    "id": "h2",
+    "topic": "云计算",
+    "type": "单选",
+    "title": "团队按已用的存储容量和实例运行时间核对费用，主要依赖哪项云特征？",
+    "options": [
+      "广泛网络接入",
+      "可计量服务",
+      "快速弹性"
+    ],
+    "correct": 1,
+    "answer": "可计量服务依据用量监测和核算，弹性支持按负载扩缩。",
+    "source": "01 PPT 28 页及备注"
+  },
+  {
+    "id": "h3",
+    "topic": "服务器",
+    "type": "单选",
+    "title": "服务器操作系统启动失败，仍要远程查看硬件告警。华为服务器可用哪个组件？",
+    "options": [
+      "iBMC",
+      "Libvirt",
+      "HDA"
+    ],
+    "correct": 0,
+    "answer": "iBMC 适用于带外硬件管理，独立于业务操作系统。",
+    "source": "02 PPT 26–43 页"
+  },
+  {
+    "id": "h4",
+    "topic": "服务器",
+    "type": "填空",
+    "title": "到达标准机柜部署场景时，塔式、刀片式、机架式属于按____分类。",
+    "expected": [
+      "硬件形态",
+      "形态"
+    ],
+    "answer": "这是形态维度，工作组级和部门级属于服务规模维度。",
+    "source": "02 PPT 12–14 页"
+  },
+  {
+    "id": "h5",
+    "topic": "存储",
+    "type": "单选",
+    "title": "等容量四盘使用 RAID 5，忽略其他开销，可用容量相当于几块盘？",
+    "options": [
+      "两块",
+      "三块",
+      "四块"
+    ],
+    "correct": 1,
+    "answer": "RAID 5 分布式单校验，等效一块盘容量用于校验。",
+    "source": "03 PPT 28–36 页"
+  },
+  {
+    "id": "h6",
+    "topic": "存储",
+    "type": "单选",
+    "title": "哪种 RAID 通过条带提升并行性且没有冗余？",
+    "options": [
+      "RAID 0",
+      "RAID 1",
+      "RAID 6"
+    ],
+    "correct": 0,
+    "answer": "RAID 0 只做条带，RAID 1 做镜像，RAID 6 使用双校验。",
+    "source": "03 PPT 28–36 页"
+  },
+  {
+    "id": "h7",
+    "topic": "存储",
+    "type": "填空",
+    "title": "iSCSI 把 SCSI 命令封装在____网络中传输。",
+    "expected": [
+      "TCP/IP",
+      "IP",
+      "TCP / IP"
+    ],
+    "answer": "它可在以太网建立 IP-SAN，给主机分配块设备。",
+    "source": "03 PPT 21、38–40 页"
+  },
+  {
+    "id": "h8",
+    "topic": "操作系统",
+    "type": "单选",
+    "title": "Linux 中系统级配置文件通常位于哪个目录？",
+    "options": [
+      "/home",
+      "/etc",
+      "/dev"
+    ],
+    "correct": 1,
+    "answer": "/etc 存许多系统级配置，/home 通常存普通用户主目录，/dev 存设备文件。",
+    "source": "05 PPT 22–59 页"
+  },
+  {
+    "id": "h9",
+    "topic": "操作系统",
+    "type": "填空",
+    "title": "Vim 在普通模式保存并退出，常用命令是____。",
+    "expected": [
+      ":wq",
+      "wq"
+    ],
+    "answer": "在命令行输入 :wq，w 表示写入，q 表示退出。",
+    "source": "05 PPT 22–59 页；手册扩展"
+  },
+  {
+    "id": "h10",
+    "topic": "虚拟化",
+    "type": "简答",
+    "title": "课件所说的虚拟化四个特点是什么？",
+    "answer": "分区在一台主机上运行多个 VM；隔离让 VM 有独立的逻辑环境；封装用文件保存执行环境；相对于硬件独立使 VM 能在兼容主机间迁移。",
+    "source": "06 PPT 9 页"
+  },
+  {
+    "id": "h11",
+    "topic": "虚拟化",
+    "type": "单选",
+    "title": "两颗 CPU，每颗 8 核，每核 2 个硬件线程，共多少逻辑处理器？",
+    "options": [
+      "16",
+      "32",
+      "64"
+    ],
+    "correct": 1,
+    "answer": "2 × 8 × 2 = 32。逻辑处理器数量与虚拟机获得的 vCPU 数量是两个概念。",
+    "source": "06 PPT 13 页；手册扩展"
+  },
+  {
+    "id": "h12",
+    "topic": "FusionCompute",
+    "type": "单选",
+    "title": "需要批量安装多台 FusionCompute 主机，课件示例优先用哪种方式？",
+    "options": [
+      "PXE",
+      "HDP",
+      "WI"
+    ],
+    "correct": 0,
+    "answer": "PXE 可以批量安装；ISO 可用于单台手动安装。",
+    "source": "07 PPT 22 页"
+  },
+  {
+    "id": "h13",
+    "topic": "FusionAccess",
+    "type": "单选",
+    "title": "在下列方案中，哪种把计算和数据主要留在终端，镜像可以集中管理？",
+    "options": [
+      "VDI",
+      "IDV",
+      "FC-SAN"
+    ],
+    "correct": 1,
+    "answer": "VDI 集中运行；IDV 的计算与数据主要留在终端。",
+    "source": "08 PPT 7 页"
+  },
+  {
+    "id": "h14",
+    "topic": "FusionAccess",
+    "type": "填空",
+    "title": "负责分摊多个 WI 实例访问压力的是____。",
+    "expected": [
+      "vLB"
+    ],
+    "answer": "vLB 在接入和访问控制层进行负载均衡，vAG 提供接入网关。",
+    "source": "08 PPT 17–18 页"
+  },
+  {
+    "id": "h15",
+    "topic": "Docker",
+    "type": "单选",
+    "title": "基于同一镜像启动两个容器，在没有挂载时它们各自写入的文件通常在哪里？",
+    "options": [
+      "各自的可写层",
+      "公共 Registry",
+      "镜像的共享只读层"
+    ],
+    "correct": 0,
+    "answer": "容器有独立的可写层，镜像层可共享。需要跨容器生命周期保存的数据可以用卷。",
+    "source": "09 PPT 10、18 页"
+  },
+  {
+    "id": "h16",
+    "topic": "Docker",
+    "type": "单选",
+    "title": "要在运行中的容器里启动一个额外的终端进程，选择什么 Docker 子命令？",
+    "options": [
+      "attach",
+      "exec",
+      "start"
+    ],
+    "correct": 1,
+    "answer": "exec 会在运行中的容器内启动进程；attach 连接已有主进程的输入输出。",
+    "source": "09 PPT 21–32 页"
+  },
+  {
+    "id": "h17",
+    "topic": "大数据",
+    "type": "单选",
+    "title": "HDFS 客户端已知道数据块的位置，实际向谁读取文件数据？",
+    "options": [
+      "DataNode",
+      "NameNode",
+      "ResourceManager"
+    ],
+    "correct": 0,
+    "answer": "客户端问 NameNode 获取位置，数据从 DataNode 直接传给客户端。",
+    "source": "LAB7 指导 2.1；Apache HDFS 文档"
+  },
+  {
+    "id": "h18",
+    "topic": "大数据",
+    "type": "填空",
+    "title": "YARN 中协调单个应用并向 ResourceManager 申请资源的是____。",
+    "expected": [
+      "ApplicationMaster",
+      "Application Master",
+      "AM"
+    ],
+    "answer": "ResourceManager 管集群全局资源，ApplicationMaster 协调本应用。",
+    "source": "同学手册大数据计算层；Apache MapReduce 文档"
+  },
+  {
+    "id": "h19",
+    "topic": "大数据",
+    "type": "简答",
+    "title": "词频中输入「云 数据 云」，写出 Map、Shuffle 和 Reduce 的中间或最终结果。",
+    "answer": "Map 为每次出现发出 (云,1)、(数据,1)、(云,1)；Shuffle 按词分组；Reduce 对云的两个 1 求和为 2，对数据求和为 1。",
+    "source": "同学手册词频算例；LAB7 指导 2.3"
+  }
+]);
 const savedWrong = read(storePrefix + 'wrong-v1', []);
 const wrong = new Set(Array.isArray(savedWrong) ? savedWrong.filter(id => quiz.some(q => q.id === id)) : []);
 const normalize = value => String(value ?? '').normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
@@ -1037,6 +1404,175 @@ get('exam-reset').addEventListener('click',() => {
 renderExam();
 tick();
 setInterval(tick,1000);
+
+const handbookShort = [
+  {
+    "q": "比较全虚拟化、半虚拟化与硬件辅助虚拟化。",
+    "a": [
+      "按来宾是否修改、VMM 分工、实现成本答。",
+      "软件全虚拟化可运行未修改来宾，但模拟会带来开销；半虚拟化让来宾配合 VMM；硬件辅助借助 CPU 扩展，高效运行未修改来宾。"
+    ],
+    "s": "06 PPT 8、11–12 页"
+  },
+  {
+    "q": "解释 KVM、QEMU 和 Libvirt 怎样协作。",
+    "a": [
+      "KVM 在 Linux 内核提供 CPU 与内存虚拟化；QEMU 在用户态提供设备模型，经 /dev/kvm 使用 KVM；Libvirt 提供统一管理 API。",
+      "三种模式：客户模式执行来宾代码，用户模式运行 QEMU，内核模式由 KVM 管理客户环境的进入与退出。"
+    ],
+    "s": "06 PPT 20–24 页"
+  },
+  {
+    "q": "用 NIST 定义概括云计算。",
+    "a": [
+      "通过网络便捷、按需访问共享的可配置资源池。",
+      "资源可快速供给和释放，用户管理工作和与服务商的交互较少。"
+    ],
+    "s": "01 PPT 22 页"
+  },
+  {
+    "q": "Cloud 1.0、2.0、3.0 的重心如何变化？",
+    "a": [
+      "1.0 强调虚拟化和资源利用率；2.0 以资源为中心，推动基础设施和资源交付标准化、自动化；3.0 以应用为中心，支持敏捷开发与应用全生命周期管理。"
+    ],
+    "s": "01 PPT 26 页及备注"
+  },
+  {
+    "q": "传统 IT 哪六个方面难跟上业务增长？",
+    "a": [
+      "上线慢、扩展难、可靠性保障难、管理复杂、单设备性能瓶颈（如 I/O 排队）、利用率低与总成本高。"
+    ],
+    "s": "01 PPT 9 页及备注"
+  },
+  {
+    "q": "什么是存储池？操作系统怎样使用池内空间？",
+    "a": [
+      "多块物理盘组成统一管理的逻辑空间；管理员从池中创建逻辑盘，OS 对它分区、格式化并使用。"
+    ],
+    "s": "03 PPT 10–11 页"
+  },
+  {
+    "q": "FusionCompute 的产品定位是什么？",
+    "a": [
+      "云操作系统软件，将计算、存储和网络资源虚拟化，再通过统一接口集中管理资源、业务和用户。"
+    ],
+    "s": "07 PPT 7 页"
+  },
+  {
+    "q": "以 VDI 为例，桌面云有什么优势？",
+    "a": [
+      "数据集中便于控制；模板交付和集中升级降低运维负担；后端机制支持快速恢复；多终端接入支持移动办公。"
+    ],
+    "s": "08 PPT 7、11–13 页"
+  },
+  {
+    "q": "镜像、容器和 Registry 如何区分？",
+    "a": [
+      "镜像是包含应用和依赖的只读模板；容器是运行实例，通常有自己的可写层；Registry 存储与分发镜像。"
+    ],
+    "s": "09 PPT 10、18–19 页"
+  },
+  {
+    "q": "HDFS 读写文件时，NameNode 和 DataNode 怎么配合？",
+    "a": [
+      "NameNode 管文件及块的元数据，DataNode 保存并读写数据块。",
+      "读时客户端先查询块位置，再从 DataNode 直接读。写时客户端取得目标节点，再将数据送入写入管道；有多个副本时，节点间传送数据并逐级确认。"
+    ],
+    "s": "LAB7 指导 2.1；Apache HDFS 架构文档"
+  },
+  {
+    "q": "计算层做什么？YARN 和 MapReduce 如何分工？",
+    "a": [
+      "YARN 分配集群资源。ResourceManager 管全局资源，NodeManager 管本节点，ApplicationMaster 协调单个应用。",
+      "Map 生成中间键值对，Shuffle/Sort 按键组织数据，Reduce 聚合。HDFS 保存输入和输出。"
+    ],
+    "s": "LAB7 指导 2.2–2.3；Apache MapReduce 文档"
+  }
+];
+handbookShort.forEach(({q,a,s},index) => {
+  const item = element('details',undefined,'answer');
+  const list = element('ul');
+  a.forEach(point => list.append(element('li',point)));
+  item.append(element('summary',(index + 1) + '．' + q),list,element('small',s,'muted'));
+  get('handbook-short-list').append(item);
+});
+
+const storageRounds = {
+  basic: [
+    ['传输类型',['SCSI', ['FC'], ['SAS']],[['IP']],[['FC']],['IP']],
+    ['数据类型',[['块级','块']],[['文件级','文件']],['块级'],[['块级','块']]],
+    ['典型应用',['任何'],[['文件服务器']],[['数据库应用','数据库']],[['视频监控']]]
+  ],
+  tradeoff: [
+    ['优点',['易于理解',['兼容性好','兼容性较好']],[['易于安装','安装容易'],'成本低'],['高扩展性',['高性能','高可用性'],['高可用性','高性能']],[['高扩展性','扩展性高'],'成本低']],
+    ['局限',['难管理',['扩展性有限','存储空间利用率不高','利用率不高'],['存储空间利用率不高','利用率不高','扩展性有限']],['性能较低',['对某些应用不适合','不适合某些应用']],['较昂贵、配置复杂',['组网兼容性问题','兼容性问题']],[['性能较低','性能低']]]
+  ]
+};
+let storageFields = [];
+function renderStorageRound() {
+  const layout = storageRounds[get('storage-round').value] || storageRounds.basic;
+  storageFields = [];
+  const rows = layout.map(([heading,...columns]) => {
+    const row = element('tr');
+    const header = element('th',heading);
+    header.scope = 'row';
+    row.append(header);
+    columns.forEach((entries,col) => {
+      const names = ['DAS','NAS','FC-SAN','IP-SAN'];
+      const cell = element('td');
+      for (const entry of entries) {
+        if (typeof entry === 'string') {
+          cell.append(element('div',entry));
+        } else {
+          const field = element('input');
+          const number = storageFields.length + 1;
+          field.placeholder = '第 ' + number + ' 空';
+          field.setAttribute('aria-label', names[col] + ' ' + heading + ' 第 ' + number + ' 空');
+          const label = element('label');
+          label.append(element('small',String(number),'muted'),field);
+          cell.append(label);
+          storageFields.push({field,entry});
+        }
+      }
+      row.append(cell);
+    });
+    return row;
+  });
+  get('storage-body').replaceChildren(...rows);
+  get('storage-answer-list').replaceChildren(...storageFields.map(({entry}) => element('li',entry[0])));
+  get('storage-result').textContent = '';
+  get('storage-answer').hidden = true;
+  get('storage-answer').open = false;
+}
+function normalizeStorage(value) {
+  return normalize(value).replace(/[\s、；，。,.\/]/g,'');
+}
+function checkStorage(event) {
+  event.preventDefault();
+  const usedByPair = new Map();
+  let score = 0;
+  for (const [index,{field,entry}] of storageFields.entries()) {
+    const value = normalizeStorage(field.value);
+    let correct = Boolean(value && entry.some(option => normalizeStorage(option) === value));
+    if (correct && get('storage-round').value === 'tradeoff') {
+      const pair = index === 2 || index === 3 ? 'fc' : index === 5 || index === 6 ? 'das' : '';
+      if (pair) {
+        const canonical = value === '利用率不高' ? '存储空间利用率不高' : value;
+        if (usedByPair.get(pair) === canonical) correct = false;
+        else usedByPair.set(pair,canonical);
+      }
+    }
+    if (correct) score++;
+    field.className = correct ? 'filled-ok' : 'filled-error';
+    field.setAttribute('aria-invalid',String(!correct));
+  }
+  get('storage-result').textContent = score + ' / ' + storageFields.length + ' 空答对';
+  get('storage-answer').hidden = false;
+}
+get('storage-round').addEventListener('change',renderStorageRound);
+get('storage-form').addEventListener('submit',checkStorage);
+get('storage-reset').addEventListener('click',renderStorageRound);
+renderStorageRound();
 </script>
 </body>
 </html>
