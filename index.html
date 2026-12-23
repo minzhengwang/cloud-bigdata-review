@@ -19,7 +19,13 @@
 .handbook-section{margin:32px 0}.handbook-links{margin:13px 0 16px}.handbook-links a{padding:4px 10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:#f3f7fc}.handbook-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.handbook-list .answer{margin:0;align-self:start}.handbook-list ul{padding-left:18px;margin:7px 0}.handbook-split{margin-top:21px}.handbook-split .answer p{margin-top:7px}.handbook-split ol{margin:8px 0;padding-left:24px}.handbook-split>.toolbar{margin-top:10px}.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.storage-table{width:100%;min-width:600px;border-collapse:collapse;text-align:left}.storage-table caption{text-align:left;padding:5px 9px;background:#f4f7fb}.storage-table th,.storage-table td{padding:8px;vertical-align:top;border:1px solid var(--line)}.storage-table th{background:#eaf0fa}.storage-table td label{display:flex;gap:4px;align-items:center;margin:4px 0}.storage-table input{width:100%;min-width:0;border:1px solid #9db0c7;border-radius:5px;padding:4px;color:var(--ink);background:white}.storage-table .filled-ok{border-color:var(--good);background:#eef8f3}.storage-table .filled-error{border-color:var(--bad);background:#fff1ef}.storage-tools{margin-top:9px}.storage-tools .note{flex:1;min-width:125px}@media(max-width:670px){.handbook-list{grid-template-columns:1fr}}
 .outline{display:grid;gap:8px}.outline .outline-chapter{background:var(--paper);border:1px solid var(--line);border-radius:10px}.outline summary{list-style:none;display:flex;align-items:start;gap:9px;cursor:pointer;overflow-wrap:anywhere}.outline summary::-webkit-details-marker{display:none}.outline summary::before{content:'▸';color:var(--blue);width:.8em;flex:none}.outline details[open]>summary::before{content:'▾'}.outline-chapter>summary{font-weight:750;padding:12px 15px}.outline-state{color:var(--good);font-weight:650;margin-left:auto;font-size:.81rem;white-space:nowrap}.outline-list{list-style:none;margin:0 0 6px 18px;padding:0 10px 1px 12px;border-left:1px solid #c5d1e1}.outline-list .outline-list{margin-left:7px;padding-left:11px}.outline-branch>summary,.outline-question>summary,.outline-shortcut{padding:6px 4px}.outline-branch>summary{font-weight:650}.outline-question>summary{font-size:.94rem;line-height:1.55}.outline-question>summary:hover,.outline-branch>summary:hover{background:#f1f5fb;border-radius:5px}.outline-type{font-size:.76rem;white-space:nowrap;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--muted);line-height:1.5;margin-top:2px}.outline-question .question{margin:4px 0 7px}.outline-question .panel{padding:10px 13px;background:#f8fafe}.outline-check{display:flex;gap:11px;flex-wrap:wrap;align-items:center;margin:8px 15px 12px}.outline-check label{cursor:pointer}.outline-check input{accent-color:var(--blue)}.outline-controls{margin-bottom:10px}.outline-controls button{padding:4px 10px}.outline-chapter:not([open]) .outline-state:empty{display:none}@media(max-width:490px){.outline-list{margin-left:10px;padding-left:7px;padding-right:4px}.outline-list .outline-list{margin-left:2px;padding-left:7px}.outline summary{gap:5px}.outline-chapter>summary{padding:10px}.outline-question .panel{padding:7px 9px}}
 .slides-section{margin:32px 0}.slides-local{margin-top:12px;display:grid;gap:4px}.slides-local input{max-width:100%}.slides-controls{display:grid;grid-template-columns:auto minmax(200px,1fr) auto minmax(130px,235px);gap:9px;align-items:center}.slides-controls select{max-width:100%;border:1px solid #9db0c7;border-radius:7px;background:white;color:var(--ink);padding:7px}.slide-results{list-style:none;margin:12px 0;padding:0;border-top:1px solid var(--line)}.slide-result{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:center;padding:10px 2px;border-bottom:1px solid var(--line)}.slide-result p{font-size:.92rem}.slide-result a{white-space:nowrap;text-decoration:none;padding:5px 9px;border:1px solid #9db0c7;border-radius:6px}.slide-result a:hover{background:#e8efff}.slide-shortcuts{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.slide-shortcuts button{padding:3px 7px}.slides-section #slide-count{margin-top:9px}.slides-section #slide-more{margin:4px 0 10px}@media(max-width:650px){.slides-controls{grid-template-columns:auto minmax(0,1fr)}.slides-controls input{width:100%}.slide-result{gap:6px}.slide-result a{font-size:.83rem}}
-.slide-note-filter{display:inline-flex;gap:5px;align-items:center;margin:8px 0 0;color:var(--ink)}.slide-note-filter input{accent-color:var(--blue)}.slide-note{padding-left:9px;border-left:2px solid #77ab9b;margin-top:5px;color:#285447}.slide-tag{font-size:.78rem;color:var(--good);margin-left:7px}</style>
+.slide-note-filter{display:inline-flex;gap:5px;align-items:center;margin:8px 0 0;color:var(--ink)}.slide-note-filter input{accent-color:var(--blue)}.slide-note{padding-left:9px;border-left:2px solid #77ab9b;margin-top:5px;color:#285447}.slide-tag{font-size:.78rem;color:var(--good);margin-left:7px}
+.note-answer{margin-top:10px;padding:8px 11px;border-left:3px solid #4b9983;border-radius:4px;background:#eff7f4;color:var(--ink)}
+.note-answer h4{margin:0 0 4px;font-size:.88rem;color:#185b4d}
+.note-answer ul{margin:2px 0;padding-left:18px}
+.note-answer li+li{margin-top:5px}.note-source{font-size:.78rem;color:var(--muted);margin:4px 0 0;display:flex;gap:7px;flex-wrap:wrap}
+.handbook-note{margin-top:9px}
+</style>
 </head>
 <body>
 <header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#slides">查课件</a><a href="#chapters">大纲</a><a class="nav-learn" href="#handbook">重点手册</a><a class="nav-memory" href="#memorize">背诵</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
@@ -99,7 +105,7 @@
 <div class="caption"><small id="memory-label" class="muted"></small><small id="memory-position" class="muted memory-position"></small></div>
 <h3 id="memory-prompt" tabindex="-1"></h3>
 <button id="memory-reveal" type="button" class="button" aria-expanded="false" aria-controls="memory-back">翻看答案</button>
-<div id="memory-back" class="memory-back" hidden><ul id="memory-points"></ul><small id="memory-source" class="muted"></small></div>
+<div id="memory-back" class="memory-back" hidden><ul id="memory-points"></ul><small id="memory-source" class="muted"></small><div id="memory-answer-notes"></div></div>
 <div class="toolbar memory-buttons" id="memory-rating" hidden>
 <button id="memory-again" type="button" class="button secondary">还要再背</button><button id="memory-known" type="button" class="button learned">已背熟</button>
 </div>
@@ -780,6 +786,396 @@ memoryCards.push(...[
     "source": "03 PPT 22 页"
   }
 ]);
+
+memoryCards.push({
+  id:'61',
+  chapter:'云计算概述',
+  prompt:'企业数据中心云化的五个转变是什么？',
+  points:['资源孤岛 → 共享资源池','集中式 → 分布式架构','专用硬件 → 软件定义','人工处理 → 自助服务与自动化','分散统计 → 统一计量'],
+  source:'01《云计算概述》PPT 第 12 页及备注'
+});
+const courseAnswerNotes = [
+  {
+    "id": "it6",
+    "src": [
+      "01-9"
+    ],
+    "text": "传统 IT 的六项挑战可按「上线、扩展、可靠、运维、性能、成本」组织：采购调试拖慢上线，单机纵向扩展有上限，孤立设备故障后难接管，多厂商设备增加管理负担，单设备 I/O 会形成瓶颈，资源闲置拉高总拥有成本。",
+    "quiz": [
+      "b5",
+      "b7"
+    ],
+    "cards": [
+      "01",
+      "51"
+    ],
+    "handbook": [
+      5
+    ],
+    "mock": [
+      "m16"
+    ]
+  },
+  {
+    "id": "cloudshift",
+    "src": [
+      "01-12"
+    ],
+    "text": "企业数据中心云化的五个转变：打通资源孤岛形成共享池，集中式架构转向分布式，专用硬件转向软件定义，人工处理转向自助和自动化服务，分散统计转向统一计量。答论述时可把每个转变与原来的一个痛点对应。",
+    "quiz": [
+      "b6",
+      "b7"
+    ],
+    "cards": [
+      "61"
+    ],
+    "handbook": [],
+    "mock": [
+      "m16"
+    ]
+  },
+  {
+    "id": "value5",
+    "src": [
+      "01-28"
+    ],
+    "text": "五项特征各写一个效果：自助开通缩短交付；多类终端通过标准网络方式共享服务；资源池动态分配提高利用率；按负载快速增减资源；记录实际用量便于算成本和识别闲置。",
+    "quiz": [
+      "b1",
+      "b4",
+      "b6",
+      "h2"
+    ],
+    "cards": [
+      "03",
+      "04"
+    ],
+    "handbook": [],
+    "mock": [
+      "m16"
+    ]
+  },
+  {
+    "id": "servicemodel",
+    "src": [
+      "01-30"
+    ],
+    "text": "服务模式看责任边界：IaaS 用户仍管来宾操作系统和应用，PaaS 用户主要管应用和数据，SaaS 用户直接用应用。",
+    "quiz": [
+      "b2"
+    ],
+    "cards": [
+      "05"
+    ],
+    "handbook": [],
+    "mock": [
+      "m11"
+    ]
+  },
+  {
+    "id": "cloudstages",
+    "src": [
+      "01-26"
+    ],
+    "text": "三阶段的递进关系是：先虚拟化提高硬件利用率，再让资源交付标准化和自动化，最后围绕应用的开发、交付与生命周期管理。",
+    "quiz": [
+      "h1"
+    ],
+    "cards": [
+      "52"
+    ],
+    "handbook": [
+      4
+    ],
+    "mock": []
+  },
+  {
+    "id": "shape",
+    "src": [
+      "02-12",
+      "02-13"
+    ],
+    "text": "形态题可举三例：塔式像独立机箱，内部扩展空间较大；机架式装入标准机柜，适合集中摆放多台；刀片式把计算板插入专用机箱，共用机箱设施。",
+    "quiz": [
+      "b8",
+      "b11",
+      "h4"
+    ],
+    "cards": [
+      "07"
+    ],
+    "handbook": [],
+    "mock": [
+      "m6"
+    ]
+  },
+  {
+    "id": "storage",
+    "src": [
+      "03-26"
+    ],
+    "text": "答存储业务类型先说接口，再说场景：块存储交付逻辑块给数据库等应用；文件存储通过文件系统和目录组织数据；对象层用唯一键与元数据组织对象，适合互联网内容、归档和备份。",
+    "quiz": [
+      "b13",
+      "b17"
+    ],
+    "cards": [
+      "10"
+    ],
+    "handbook": [],
+    "mock": [
+      "m5"
+    ]
+  },
+  {
+    "id": "network",
+    "src": [
+      "03-17",
+      "03-19",
+      "03-21"
+    ],
+    "text": "同样走 IP 也要看交付的单位：NAS 上的 NFS/SMB 交付文件共享，IP-SAN 上的 iSCSI 把 SCSI 命令封装进 TCP/IP，交付给主机的是可作为磁盘使用的块设备。FC-SAN 则通过 FC 网络提供块访问。",
+    "quiz": [
+      "b12",
+      "b14",
+      "b16",
+      "b19",
+      "h7"
+    ],
+    "cards": [
+      "12",
+      "13",
+      "14"
+    ],
+    "handbook": [],
+    "mock": [
+      "m17"
+    ]
+  },
+  {
+    "id": "vmtraits",
+    "src": [
+      "06-5",
+      "06-9"
+    ],
+    "text": "虚拟化通过抽象把上层系统与具体硬件解耦。四点写成动作：分区为多个 VM 划资源，隔离让环境和故障相对独立，封装把 VM 配置与状态保存在一组文件，硬件独立让 VM 在兼容主机间迁移。",
+    "quiz": [
+      "b26",
+      "b29",
+      "h10"
+    ],
+    "cards": [
+      "16",
+      "53"
+    ],
+    "handbook": [],
+    "mock": []
+  },
+  {
+    "id": "vmhw",
+    "src": [
+      "06-8"
+    ],
+    "text": "硬件辅助虚拟化可用 Intel 的例子展开：VT-x 帮助 CPU 虚拟化，EPT 用于内存地址转换，VT-d 用于 I/O 设备虚拟化。三者分别对应处理器、内存和设备。",
+    "quiz": [
+      "b24",
+      "b30"
+    ],
+    "cards": [
+      "18"
+    ],
+    "handbook": [
+      1
+    ],
+    "mock": []
+  },
+  {
+    "id": "kvm",
+    "src": [
+      "06-20",
+      "06-21",
+      "06-22",
+      "06-23",
+      "06-24"
+    ],
+    "text": "KVM 利用 Linux 内核和处理器扩展运行 vCPU，QEMU 在用户态提供设备模型，经 /dev/kvm 以 ioctl 与内核交互。客户模式执行来宾代码；需模拟的 I/O 使客户退出，由内核处理切换，并在需要时交给 QEMU。Libvirt 的统一接口还能管理虚拟网络和存储。",
+    "quiz": [
+      "b25",
+      "b27",
+      "b28",
+      "b31"
+    ],
+    "cards": [
+      "19",
+      "20"
+    ],
+    "handbook": [
+      2
+    ],
+    "mock": [
+      "m12"
+    ]
+  },
+  {
+    "id": "fc",
+    "src": [
+      "07-10",
+      "07-11"
+    ],
+    "text": "记住「CNA 管节点，VRM 管集群」。CNA 管本机 VM 与计算、存储、网络；VRM 提供 Web 管理界面，管集群的块存储、IP/VLAN、虚拟机生命周期、分布和迁移。",
+    "quiz": [
+      "b32",
+      "b35"
+    ],
+    "cards": [
+      "21",
+      "22"
+    ],
+    "handbook": [
+      7
+    ],
+    "mock": [
+      "m13"
+    ]
+  },
+  {
+    "id": "fa",
+    "src": [
+      "08-9",
+      "08-15",
+      "08-16",
+      "08-19",
+      "08-20"
+    ],
+    "text": "按用户访问顺序答：终端通过 WI 登录，AD 验证身份，HDC 提供已分配的桌面信息，终端再以 HDP 接入桌面内的 HDA。ITA 侧重桌面的创建、发放和运维；FusionCompute 提供底层虚拟化。",
+    "quiz": [
+      "b37",
+      "b38",
+      "b39",
+      "b40",
+      "b41"
+    ],
+    "cards": [
+      "25",
+      "27",
+      "29",
+      "30"
+    ],
+    "handbook": [],
+    "mock": [
+      "m14"
+    ]
+  },
+  {
+    "id": "vdi",
+    "src": [
+      "08-7",
+      "08-9"
+    ],
+    "text": "VDI 把运行和数据集中到云端，方便集中交付和多终端接入，依赖网络可用性；IDV 的镜像可以集中管理，日常计算和数据主要在终端，适用于有本地或离线运行需求的场景。",
+    "quiz": [
+      "h13"
+    ],
+    "cards": [
+      "26",
+      "54"
+    ],
+    "handbook": [
+      8
+    ],
+    "mock": []
+  },
+  {
+    "id": "vlb",
+    "src": [
+      "08-18"
+    ],
+    "text": "vLB 在登录入口分散访问，把到同一域名的请求分给多台 WI，以降低单个 WI 的负担、提升接入可用性。",
+    "quiz": [
+      "h14"
+    ],
+    "cards": [
+      "28"
+    ],
+    "handbook": [],
+    "mock": []
+  },
+  {
+    "id": "docker",
+    "src": [
+      "09-8",
+      "09-10",
+      "09-12",
+      "09-18"
+    ],
+    "text": "镜像封装应用和运行所需的用户态文件，便于开发、测试和部署使用一致的环境。容器通过自身可写层记录运行修改，并依赖宿主机内核；虚拟机运行自己的来宾内核。",
+    "quiz": [
+      "b42",
+      "b44",
+      "b46",
+      "b47",
+      "h15"
+    ],
+    "cards": [
+      "31",
+      "32",
+      "56"
+    ],
+    "handbook": [
+      9
+    ],
+    "mock": [
+      "m10"
+    ]
+  },
+  {
+    "id": "run",
+    "src": [
+      "09-26"
+    ],
+    "text": "笔试写 docker run 时可解释参数：-d 后台运行，-p 按「宿主机端口:容器端口」映射，--name 指定容器名；-it 常用于交互终端。用 docker ps 或 docker container port 查看映射。",
+    "quiz": [
+      "b56",
+      "b57",
+      "b59"
+    ],
+    "cards": [
+      "39",
+      "40"
+    ],
+    "handbook": [],
+    "mock": [
+      "m18"
+    ]
+  }
+];
+function renderAnswerNotes(host,group,id) {
+  const items = courseAnswerNotes.filter(item => item[group].includes(id));
+  if (!items.length) return;
+  const block = element('div',undefined,'note-answer');
+  block.append(element('h4','PPT 备注答题要点'));
+  const list = element('ul');
+  for (const item of items) {
+    const point = element('li',item.text);
+    const sources = element('div',undefined,'note-source');
+    for (const ref of item.src) {
+      const [code,page] = ref.split('-');
+      const link = element('a','PPT '+code+' 第 '+page+' 页');
+      link.href = '#slides';
+      link.addEventListener('click',() => {
+        get('slide-note-only').checked = true;
+        get('slide-deck').value = code;
+        get('slide-query').value = code + ' 第 ' + page + ' 页';
+        searchSlides();
+      });
+      sources.append(link);
+    }
+    point.append(sources);
+    list.append(point);
+  }
+  block.append(list);
+  host.append(block);
+}
 const memoryKey = storePrefix + 'memory-v1';
 const savedMemory = read(memoryKey, {});
 const memoryRatings = savedMemory && typeof savedMemory === 'object' ? savedMemory : {};
@@ -809,6 +1205,8 @@ function renderMemory(focusPrompt = false) {
   get('memory-prompt').textContent = card.prompt;
   get('memory-points').replaceChildren(...card.points.map(point => element('li',point)));
   get('memory-source').textContent = card.source;
+  get('memory-answer-notes').replaceChildren();
+  renderAnswerNotes(get('memory-answer-notes'),'cards',card.id);
   const reveal = get('memory-reveal');
   reveal.textContent = memoryRevealed ? '盖住答案' : '翻看答案';
   reveal.setAttribute('aria-expanded',String(memoryRevealed));
@@ -1194,6 +1592,7 @@ function renderBankCard(question, inOutline = false) {
   feedback.setAttribute('role','status');
   const answer = element('details',undefined,'answer');
   answer.append(element('summary','参考答案'),element('p',question.answer),element('small',question.source,'muted'));
+  renderAnswerNotes(answer,'quiz',question.id);
   function grade(correct) {
     recordObjective(question,correct);
     feedback.textContent = correct ? '回答正确' : '已加入错题。可以再试一次或看解析。';
@@ -1343,6 +1742,7 @@ function renderExam() {
           });
           review.append(element('strong','参考要点'),list,score);
         }
+        renderAnswerNotes(review,'mock',q.id);
         card.append(review);
       }
       section.append(card);
@@ -1482,6 +1882,7 @@ handbookShort.forEach(({q,a,s},index) => {
   const list = element('ul');
   a.forEach(point => list.append(element('li',point)));
   item.append(element('summary',(index + 1) + '．' + q),list,element('small',s,'muted'));
+  renderAnswerNotes(item,'handbook',index+1);
   get('handbook-short-list').append(item);
 });
 
@@ -1898,6 +2299,7 @@ function createOutlineItem(entry) {
     const points = element('ul');
     priority.a.forEach(point => points.append(element('li',point)));
     answer.append(points,element('small',priority.s,'muted'));
+    renderAnswerNotes(answer,'handbook',Number(entry.slice(1)));
     detail.append(answer);
   });
   return detail;
