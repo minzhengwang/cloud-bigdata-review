@@ -17,10 +17,11 @@
 @media(max-width:720px){.learn-layout,.exam-options{grid-template-columns:1fr}.response-form .button{margin-left:0}.response-form input{display:block;margin-bottom:6px}.nav-learn{display:none}}
 .memory-section{margin:32px 0}.memory-toolbar{margin-bottom:14px}.memory-progress{margin-left:auto;font-size:.86rem}.flashcard{border:1px solid #acbfd5;border-radius:14px;background:var(--paper);padding:22px;max-width:800px;margin:auto;box-shadow:0 4px 0 #e2eaf3}.flashcard h3{font-size:clamp(1.13rem,3vw,1.4rem);line-height:1.45;margin:6px 0 14px}.memory-back{background:#eff8f5;border-left:4px solid #2b9678;padding:10px 16px;margin:8px 0 14px;border-radius:6px}.memory-back ul{padding-left:19px;margin:0 0 7px}.memory-back li+li{margin-top:6px}.memory-status{min-height:1.5em;display:block}.memory-buttons{margin:8px 0 0}.memory-buttons .button{min-height:40px}.memory-buttons .button.learned{background:#12694b}.memory-position{font-variant-numeric:tabular-nums}.memory-empty{padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:12px}.nav-memory{white-space:nowrap}@media(max-width:490px){nav{gap:10px}.nav-learn{display:none}.memory-progress{margin-left:0}.flashcard{padding:15px}}
 .handbook-section{margin:32px 0}.handbook-links{margin:13px 0 16px}.handbook-links a{padding:4px 10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:#f3f7fc}.handbook-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.handbook-list .answer{margin:0;align-self:start}.handbook-list ul{padding-left:18px;margin:7px 0}.handbook-split{margin-top:21px}.handbook-split .answer p{margin-top:7px}.handbook-split ol{margin:8px 0;padding-left:24px}.handbook-split>.toolbar{margin-top:10px}.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.storage-table{width:100%;min-width:600px;border-collapse:collapse;text-align:left}.storage-table caption{text-align:left;padding:5px 9px;background:#f4f7fb}.storage-table th,.storage-table td{padding:8px;vertical-align:top;border:1px solid var(--line)}.storage-table th{background:#eaf0fa}.storage-table td label{display:flex;gap:4px;align-items:center;margin:4px 0}.storage-table input{width:100%;min-width:0;border:1px solid #9db0c7;border-radius:5px;padding:4px;color:var(--ink);background:white}.storage-table .filled-ok{border-color:var(--good);background:#eef8f3}.storage-table .filled-error{border-color:var(--bad);background:#fff1ef}.storage-tools{margin-top:9px}.storage-tools .note{flex:1;min-width:125px}@media(max-width:670px){.handbook-list{grid-template-columns:1fr}}
+.outline{display:grid;gap:8px}.outline .outline-chapter{background:var(--paper);border:1px solid var(--line);border-radius:10px}.outline summary{list-style:none;display:flex;align-items:start;gap:9px;cursor:pointer;overflow-wrap:anywhere}.outline summary::-webkit-details-marker{display:none}.outline summary::before{content:'▸';color:var(--blue);width:.8em;flex:none}.outline details[open]>summary::before{content:'▾'}.outline-chapter>summary{font-weight:750;padding:12px 15px}.outline-state{color:var(--good);font-weight:650;margin-left:auto;font-size:.81rem;white-space:nowrap}.outline-list{list-style:none;margin:0 0 6px 18px;padding:0 10px 1px 12px;border-left:1px solid #c5d1e1}.outline-list .outline-list{margin-left:7px;padding-left:11px}.outline-branch>summary,.outline-question>summary,.outline-shortcut{padding:6px 4px}.outline-branch>summary{font-weight:650}.outline-question>summary{font-size:.94rem;line-height:1.55}.outline-question>summary:hover,.outline-branch>summary:hover{background:#f1f5fb;border-radius:5px}.outline-type{font-size:.76rem;white-space:nowrap;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--muted);line-height:1.5;margin-top:2px}.outline-question .question{margin:4px 0 7px}.outline-question .panel{padding:10px 13px;background:#f8fafe}.outline-check{display:flex;gap:11px;flex-wrap:wrap;align-items:center;margin:8px 15px 12px}.outline-check label{cursor:pointer}.outline-check input{accent-color:var(--blue)}.outline-controls{margin-bottom:10px}.outline-controls button{padding:4px 10px}.outline-chapter:not([open]) .outline-state:empty{display:none}@media(max-width:490px){.outline-list{margin-left:10px;padding-left:7px;padding-right:4px}.outline-list .outline-list{margin-left:2px;padding-left:7px}.outline summary{gap:5px}.outline-chapter>summary{padding:10px}.outline-question .panel{padding:7px 9px}}
 </style>
 </head>
 <body>
-<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">章节</a><a class="nav-learn" href="#handbook">重点手册</a><a class="nav-memory" href="#memorize">背诵</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
+<header class="bar"><nav class="wrap" aria-label="主导航"><a href="#" class="brand"><span class="logo" aria-hidden="true">云</span>云计算复习</a><a href="#scope">考试范围</a><a href="#chapters">大纲</a><a class="nav-learn" href="#handbook">重点手册</a><a class="nav-memory" href="#memorize">背诵</a><a href="#practice">题库</a><a href="#mock">模拟卷</a></nav></header>
 <main class="wrap">
 <header class="hero">
 <div><h1>云计算与大数据<br>期末复习</h1><p>对照老师的大纲复习九个主题，练 88 道题，再做一套 100 分模拟卷。</p><div class="actions"><a class="button" href="#memorize">开始背诵</a><a class="button outline" href="#practice">开始做题</a><a class="button outline" href="#mock">做模拟卷</a></div></div>
@@ -30,7 +31,9 @@
 <div class="panel"><div class="caption"><strong>笔试题型</strong><a href="#handbook">同学整理的重点手册</a></div><div class="weights"><div><b>15%</b><span>填空</span></div><div><b>15%</b><span>单选</span></div><div><b>30%</b><span>简答</span></div><div><b>15%</b><span>论述</span></div><div><b>25%</b><span>综合</span></div></div></div>
 <div class="panel"><div class="caption"><strong>章节进度</strong><span id="progress-count" class="muted"></span></div><progress id="progress" max="9" value="0" aria-label="章节进度"></progress><small class="muted" id="storage-status">进度保存于当前浏览器</small></div>
 </section>
-<section id="chapters"><div class="heading"><h2>按章节复习</h2><p>展开考点，完成后勾选</p></div><div class="grid" id="topics"></div></section>
+<section id="chapters"><div class="heading"><h2>考试大纲目录</h2><p>展开章节，再点考点下的题目</p></div>
+<div class="toolbar outline-controls"><button type="button" class="button secondary" id="outline-expand">展开全部考点</button><button type="button" class="button secondary" id="outline-collapse">折叠全部</button><a href="https://share.imubu.com/doc/2Zj4Da2f5h">老师的幕布大纲</a></div>
+<div class="outline" id="topics"></div></section>
 <details class="panel coverage"><summary>逐项核对老师的大纲</summary>
 <ul>
 <li><strong>云计算概述</strong>　传统 IT 难以支撑企业快速增长，云计算降本增效、服务和部署模式。PPT 01。</li>
@@ -179,35 +182,6 @@ const chapterGroups = chapterNames.concat(['LAB5','LAB6','LAB7']);
 function refreshProgress() {
   get('progress').value = completed.size;
   get('progress-count').textContent = completed.size + ' / ' + topics.length + ' 章';
-}
-for (const [index, [id,title,desc,first,second,source]] of topics.entries()) {
-  const detail = element('details', undefined, 'topic');
-  const summary = element('summary',title);
-  summary.append(element('small',desc));
-  const body = element('div', undefined, 'body');
-  const list = element('ul');
-  list.append(element('li',first),element('li',second));
-  const label = element('label');
-  const checkbox = element('input');
-  checkbox.type = 'checkbox';
-  checkbox.checked = completed.has(id);
-  checkbox.addEventListener('change', () => {
-    if (checkbox.checked) completed.add(id); else completed.delete(id);
-    save(progressKey, [...completed]);
-    refreshProgress();
-  });
-  const lessonLink = element('a','练本章');
-  lessonLink.href = '#practice';
-  lessonLink.addEventListener('click', () => {
-    get('topic-filter').value = chapterNames[index];
-    get('filter').value = '';
-    get('wrong-only').checked = false;
-    filterQuestions();
-  });
-  label.append(checkbox,' 已复习');
-  body.append(list,element('small',source,'muted'),label,lessonLink);
-  detail.append(summary,body);
-  get('topics').append(detail);
 }
 refreshProgress();
 
@@ -1199,9 +1173,9 @@ for (const group of chapterGroups) get('topic-filter').append(element('option',g
 let filtered = quiz;
 let visibleCount = 0;
 const chunkSize = 12;
-function renderBankCard(question) {
+function renderBankCard(question, inOutline = false) {
   const card = element('article',undefined,'question panel');
-  card.append(element('small',question.topic + ' / ' + question.type,'muted'),element('h3',question.title));
+  if (!inOutline) card.append(element('small',question.topic + ' / ' + question.type,'muted'),element('h3',question.title));
   const feedback = element('p',undefined,'note');
   feedback.setAttribute('role','status');
   const answer = element('details',undefined,'answer');
@@ -1573,6 +1547,376 @@ get('storage-round').addEventListener('change',renderStorageRound);
 get('storage-form').addEventListener('submit',checkStorage);
 get('storage-reset').addEventListener('click',renderStorageRound);
 renderStorageRound();
+
+const examOutline = [
+  [
+    "云计算概述",
+    [
+      [
+        "云计算的定义和发展",
+        "@3",
+        "@4",
+        "h1"
+      ],
+      [
+        "传统 IT 架构与企业高速发展",
+        "b5",
+        "b7",
+        "@5"
+      ],
+      [
+        "云计算如何降本增效",
+        "b1",
+        "b4",
+        "b6",
+        "h2"
+      ],
+      [
+        "服务模式与部署模式",
+        "b2",
+        "b3"
+      ]
+    ]
+  ],
+  [
+    "服务器基础",
+    [
+      [
+        "不同分类",
+        [
+          "按硬件形态",
+          "b8",
+          "h4"
+        ],
+        [
+          "按服务规模",
+          "b9",
+          "b10"
+        ],
+        "b11"
+      ],
+      [
+        "硬件管理（课件补充）",
+        "h3"
+      ]
+    ]
+  ],
+  [
+    "存储技术基础",
+    [
+      [
+        "存储业务类型",
+        "b13",
+        "b17"
+      ],
+      [
+        "存储池",
+        "b15",
+        "b18",
+        "@6"
+      ],
+      [
+        "存储组网对比",
+        "b12",
+        "b14",
+        "b16",
+        "b19",
+        "h7",
+        "#storage-fill"
+      ],
+      [
+        "RAID（课件补充）",
+        "h5",
+        "h6"
+      ]
+    ]
+  ],
+  [
+    "操作系统",
+    [
+      [
+        "openEuler",
+        [
+          "默认文件系统",
+          "b20",
+          "b22"
+        ],
+        [
+          "内核来源",
+          "b21"
+        ]
+      ],
+      [
+        "Linux 常用操作（课件补充）",
+        "h8",
+        "h9"
+      ]
+    ]
+  ],
+  [
+    "虚拟化",
+    [
+      [
+        "虚拟化主要特点与核心目标",
+        "b26",
+        "b29",
+        "h10"
+      ],
+      [
+        "虚拟化的类型",
+        [
+          "全虚拟化和三类对比",
+          "b30",
+          "@1"
+        ],
+        [
+          "半虚拟化",
+          "b23"
+        ],
+        [
+          "硬件辅助虚拟化",
+          "b24"
+        ]
+      ],
+      [
+        "KVM",
+        [
+          "运行模式",
+          "b27"
+        ],
+        [
+          "核心组件与 QEMU",
+          "b25",
+          "b31",
+          "@2"
+        ],
+        [
+          "Libvirt",
+          "b28"
+        ]
+      ],
+      [
+        "逻辑处理器（课件补充）",
+        "h11"
+      ]
+    ]
+  ],
+  [
+    "华为虚拟化平台",
+    [
+      [
+        "FusionCompute 的定位、架构与组成",
+        "b35",
+        "@7"
+      ],
+      [
+        "VRM 与 CNA",
+        [
+          "角色分工",
+          "b32"
+        ],
+        [
+          "VRM 推荐部署",
+          "b33"
+        ],
+        [
+          "CNA 硬件要求",
+          "b34",
+          "b36"
+        ]
+      ],
+      [
+        "安装方式（课件补充）",
+        "h12"
+      ]
+    ]
+  ],
+  [
+    "华为桌面云",
+    [
+      [
+        "FusionAccess 的主要功能与桌面云优势",
+        "b41",
+        "@8"
+      ],
+      [
+        "组件与身份验证",
+        [
+          "WI、AD 和 HDC",
+          "b37",
+          "b39",
+          "b40"
+        ],
+        [
+          "vLB 和接入控制",
+          "h14"
+        ],
+        [
+          "HDA 与 HDP",
+          "b38"
+        ]
+      ],
+      [
+        "VDI 与 IDV（课件补充）",
+        "h13"
+      ]
+    ]
+  ],
+  [
+    "Docker",
+    [
+      [
+        "容器与镜像",
+        "b42",
+        "b47",
+        "h15",
+        "@9"
+      ],
+      [
+        "容器隔离的核心",
+        "b43",
+        "b44",
+        "b46"
+      ],
+      [
+        "镜像仓库",
+        "b45"
+      ],
+      [
+        "容器命令（课件补充）",
+        "h16"
+      ],
+      [
+        "LAB5 · Docker 实用工具",
+        "b56",
+        "b57",
+        "b58",
+        "b59"
+      ],
+      [
+        "LAB6 · Docker Compose",
+        "b60",
+        "b61",
+        "b62",
+        "b63",
+        "b64"
+      ]
+    ]
+  ],
+  [
+    "大数据",
+    [
+      [
+        "4V 特征",
+        "b48",
+        "b53"
+      ],
+      [
+        "HDFS",
+        [
+          "架构及读写",
+          "b49",
+          "b55",
+          "h17",
+          "@10"
+        ],
+        [
+          "LAB7 · HDFS 上传、分块与副本",
+          "b65",
+          "b66",
+          "b67",
+          "b68",
+          "b69"
+        ]
+      ],
+      [
+        "计算层",
+        [
+          "YARN 资源调度",
+          "b50",
+          "b52",
+          "h18"
+        ],
+        [
+          "MapReduce 与 Spark",
+          "b51",
+          "b54",
+          "h19",
+          "@11"
+        ]
+      ]
+    ]
+  ]
+];
+const outlineNodes = [];
+const outlineQuestions = new Map(quiz.map(q => [q.id,q]));
+function listItem(child) {
+  const li = element('li');
+  li.append(child);
+  return li;
+}
+function createOutlineBranch([label,...children]) {
+  const branch = element('details',undefined,'outline-branch');
+  const list = element('ul',undefined,'outline-list');
+  children.forEach(child => list.append(listItem(createOutlineItem(child))));
+  branch.append(element('summary',label),list);
+  outlineNodes.push(branch);
+  return branch;
+}
+function createOutlineItem(entry) {
+  if (Array.isArray(entry)) return createOutlineBranch(entry);
+  if (entry === '#storage-fill') {
+    const link = element('a','去做存储组网十空练习','outline-shortcut');
+    link.href = entry;
+    return link;
+  }
+  const priority = entry.startsWith('@') ? handbookShort[Number(entry.slice(1)) - 1] : null;
+  const question = outlineQuestions.get(entry);
+  const detail = element('details',undefined,'outline-question');
+  const summary = element('summary');
+  summary.append(element('span',priority ? '优先简答' : question.type,'outline-type'),
+    element('span',priority ? priority.q : question.title));
+  detail.append(summary);
+  detail.addEventListener('toggle',() => {
+    if (!detail.open || detail.children.length > 1) return;
+    if (!priority) { detail.append(renderBankCard(question,true)); return; }
+    const answer = element('div',undefined,'question panel');
+    const points = element('ul');
+    priority.a.forEach(point => points.append(element('li',point)));
+    answer.append(points,element('small',priority.s,'muted'));
+    detail.append(answer);
+  });
+  return detail;
+}
+for (const [i,[name,branches]] of examOutline.entries()) {
+  const [id,,,,,source] = topics[i];
+  const chapter = element('details',undefined,'outline-chapter');
+  const summary = element('summary',name);
+  const state = element('span',completed.has(id) ? '已复习' : '','outline-state');
+  summary.append(state);
+  const list = element('ul',undefined,'outline-list');
+  branches.forEach(branch => list.append(listItem(createOutlineBranch(branch))));
+  const footer = element('div',undefined,'outline-check');
+  const label = element('label');
+  const check = element('input');
+  check.type = 'checkbox';
+  check.checked = completed.has(id);
+  check.addEventListener('change',() => {
+    if (check.checked) completed.add(id); else completed.delete(id);
+    state.textContent = check.checked ? '已复习' : '';
+    save(progressKey,[...completed]);
+    refreshProgress();
+  });
+  label.append(check,' 已复习');
+  footer.append(label,element('small',source,'muted'));
+  chapter.append(summary,list,footer);
+  get('topics').append(chapter);
+  outlineNodes.push(chapter);
+}
+get('outline-expand').addEventListener('click',() => outlineNodes.forEach(node => { node.open = true; }));
+get('outline-collapse').addEventListener('click',() =>
+  get('topics').querySelectorAll('details').forEach(node => { node.open = false; }));
+
 </script>
 </body>
 </html>
